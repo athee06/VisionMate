@@ -1,0 +1,2062 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: VisionMate v6.0.1\n"
+"POT-Creation-Date: 2026-11-26 22:36+0300\n"
+"PO-Revision-Date: 2026-12-01 18:37+0300\n"
+"Last-Translator: Engin Albayrak <mealbayrak@hotmail.com>\n"
+"Language-Team: \n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+"X-Poedit-Basepath: ../../../globalPlugins/visionMate\n"
+"X-Poedit-Flags-xgettext: --add-comments=D:\\engin\\Downloads\\mealbayrak-"
+"VisionMate-5393b5d\\addon\\globalPlugins\\visionMate\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: __init__.py:25 dialogs.py:58 settings.py:37
+msgid "VisionMate"
+msgstr "VisionMate"
+
+#: __init__.py:247
+msgid ""
+"VisionMate cannot find its vision data download. Please reinstall the add-on."
+msgstr ""
+"VisionMate görsel veri indirme işlemini bulamıyor. Lütfen eklentiyi yeniden "
+"yükleyin."
+
+#: __init__.py:290
+msgid "describing a picture"
+msgstr "Bir görsel betimleniyor"
+
+#: __init__.py:354 autoimages.py:116 photos.py:84 photos.py:249 photos.py:304
+msgid "Image: "
+msgstr "Görsel: "
+
+#: __init__.py:358
+msgid "Read all &text"
+msgstr "Tüm metni &oku"
+
+#: __init__.py:393
+msgid "VisionMate restarted"
+msgstr "VisionMate yeniden başlatıldı"
+
+#: __init__.py:399
+#, python-brace-format
+msgid "Could not describe the image: {error}"
+msgstr "Görsel betimlenemiyor: {error}"
+
+#: __init__.py:415
+msgid "No description was produced."
+msgstr "Hiçbir betimleme üretilmedi."
+
+#: __init__.py:435
+msgid "Windows OCR is not available."
+msgstr "Windows OCR kullanılamıyor."
+
+#: __init__.py:438
+msgid "No text found."
+msgstr "Metin bulunamadı."
+
+#: __init__.py:442
+msgid "Text in the image:"
+msgstr "Görseldeki metin:"
+
+#: __init__.py:456
+msgid "Please wait until the description is finished."
+msgstr "Lütfen betimleme bitene kadar bekleyin."
+
+#: __init__.py:462
+msgid "answering your question"
+msgstr "sorunuz yanıtlanıyor"
+
+#: __init__.py:472
+msgid "I can only answer questions about this image."
+msgstr "Sadece bu görselle ilgili soruları yanıtlayabiliyorum."
+
+#: __init__.py:562
+#, python-brace-format
+msgid "Could not answer the question: {error}"
+msgstr "Soru yanıtlanamadı: {error}"
+
+#: __init__.py:582
+msgid "Turns automatic descriptions of images without a label on or off."
+msgstr "Etiketsiz görsellerin otomatik açıklamalarını açar veya kapatır."
+
+#: __init__.py:592
+msgid "Automatic image descriptions on"
+msgstr "Otomatik görsel betimlemeleri açık"
+
+#: __init__.py:594
+msgid "Automatic image descriptions off"
+msgstr "Otomatik görsel betimlemeleri kapalı"
+
+#: __init__.py:601
+msgid "Turns naming of buttons that have no name, from their icon, on or off."
+msgstr ""
+"Adı olmayan düğmelerin simgelerinden adlandırılmasını açar veya kapatır."
+
+#: __init__.py:611
+msgid "Button names on"
+msgstr "Düğme adları açık"
+
+#: __init__.py:613
+msgid "Button names off"
+msgstr "Düğme adları kapalı"
+
+#: __init__.py:618
+msgid ""
+"Gives your own name to the current button, or to the current item in the "
+"overlay."
+msgstr ""
+"Geçerli düğmeye veya arayüzdeki geçerli öğeye belirlediğiniz adı verir."
+
+#: __init__.py:638
+msgid "No item here to name."
+msgstr "Burada adlandırılacak öğe yok."
+
+#: __init__.py:654
+msgid "Only buttons and items in the overlay can be named."
+msgstr "Yalnızca katmandaki düğmeler ve öğeler adlandırılabilir."
+
+#: __init__.py:666
+msgid ""
+"Opens the overlay: the current window as a list of its texts and icons. "
+"Enter clicks an item in the real window, Escape closes."
+msgstr ""
+"Katmanı açar: Geçerli penceredeki metinleri ve simgeleri listeler. Enter "
+"gerçek penceredeki bir öğeye tıklar, Escape kapanır."
+
+#: __init__.py:677
+msgid ""
+"Finds something in the current window, like the Save button: says roughly "
+"where it is and offers to click it or move the mouse there"
+msgstr ""
+"Geçerli pencerede Kaydet düğmesi gibi bir şey bulur: kabaca nerede olduğunu "
+"söyler ve tıklamayı veya fareyi oraya hareket ettirmeyi önerir"
+
+#: __init__.py:704
+msgid "Could not take a picture of the screen."
+msgstr "Ekran görüntüsü alınamadı."
+
+#: __init__.py:709
+msgid ""
+"Describes the current element. Press twice for a detailed description in a "
+"window."
+msgstr ""
+"Geçerli öğeyi açıklar. Bir pencerede ayrıntılı açıklama için iki kez basın."
+
+#: __init__.py:730 assist.py:226
+msgid "This element has no location on screen."
+msgstr "Bu öğenin ekranda konumu yok."
+
+#: __init__.py:746
+msgid "describing the element"
+msgstr "öge betimleniyor"
+
+#: __init__.py:776
+msgid ""
+"Describes the current window. Press twice for a detailed description in a "
+"window."
+msgstr "Geçerli pencereyi betimler. ayrıntılı betimleme için iki kez basın."
+
+#: __init__.py:785
+msgid "describing the window"
+msgstr "pencere betimleniyor"
+
+#: __init__.py:789
+msgid ""
+"Describes the whole screen. Press twice for a detailed description in a "
+"window."
+msgstr "Tüm ekranı betimler. ayrıntılı betimleme için iki kez basın."
+
+#: __init__.py:796
+msgid "describing the screen"
+msgstr "ekran betimleniyor"
+
+#: __init__.py:801
+msgid ""
+"Describes the image or image file on the clipboard. Press twice for a "
+"detailed description in a window."
+msgstr ""
+"Panodaki görseli veya görsel dosyasını betimler. ayrıntılı betimleme için "
+"iki kez basın."
+
+#: __init__.py:828
+msgid "No image or image file on the clipboard."
+msgstr "Panoda görsel veya görsel dosyası yok."
+
+#: __init__.py:831
+msgid "describing the clipboard"
+msgstr "pano betimleniyor"
+
+#: __init__.py:837
+msgid ""
+"Stops a description or an answer that is still coming, or a held mouse button"
+msgstr ""
+"Hazırlanmakta olan bir betimlemeyi, yanıtı veya basılı tutulan fare "
+"düğmesini durdurur"
+
+#: __init__.py:845
+msgid "Says how far VisionMate is with a description or an answer"
+msgstr "VisionMate'in bir açıklama veya yanıtta ne aşamada olduğunu söyler"
+
+#: __init__.py:854
+msgid ""
+"Takes the help VisionMate offers where a window, dialog or control tells "
+"NVDA little. Press twice for no more offers in this program, or to have them "
+"back"
+msgstr ""
+"Bir pencere, iletişim kutusu veya denetimin NVDA'ya yetersiz bilgi verdiği "
+"durumlarda VisionMate desteğini başlatır. burada bu tür ipuçlarını kapatmak "
+"veya yeniden açmak üzere iki kez basın."
+
+#: __init__.py:865
+msgid ""
+"Pointer mode: the arrow keys move the mouse pointer, Enter clicks, Space "
+"holds the button for dragging, A opens more actions, G switches to the game "
+"mouse, Escape leaves"
+msgstr ""
+"İşaretçi modu: ok tuşları fare işaretçisini hareket ettirir, Enter "
+"tıklamaları, Space sürükleme için düğmeyi tutar, A daha fazla eylem açar, G "
+"oyun faresine geçer, Escape İşaretçi modunu kapatır."
+
+#: __init__.py:875
+msgid ""
+"Controller mode: a connected game controller works the mouse pointer in any "
+"window"
+msgstr ""
+"Kumanda modu: bağlı bir oyun denetleyicisi, fare işaretçisini herhangi bir "
+"pencerede çalıştırır."
+
+#: __init__.py:884
+msgid ""
+"Describes the newest picture in a chat, leaving out emoji and the little "
+"pictures next to names. Press twice for a detailed description in a window."
+msgstr ""
+"Emojileri ve adların yanındaki küçük resimleri dışarıda bırakarak sohbetteki "
+"en yeni görseli betimler. ayrıntılı betimleme için iki kez basın."
+
+#: actions.py:28
+msgid "Tap"
+msgstr "Dokun"
+
+#: actions.py:28
+msgid "Double tap"
+msgstr "Çift dokun"
+
+#: actions.py:28
+msgid "Long press"
+msgstr "Uzun bas"
+
+#: actions.py:29
+msgid "Swipe left"
+msgstr "Sola kaydır"
+
+#: actions.py:29
+msgid "Swipe right"
+msgstr "Sağa kaydır"
+
+#: actions.py:29
+msgid "Swipe up"
+msgstr "Yukarı kaydır"
+
+#: actions.py:30
+msgid "Swipe down"
+msgstr "Aşağı kaydır"
+
+#: actions.py:30
+msgid "Swipe left with two fingers"
+msgstr "İki parmakla sola kaydır"
+
+#: actions.py:31
+msgid "Swipe right with two fingers"
+msgstr "İki parmakla sağa kaydır"
+
+#: actions.py:31
+msgid "Swipe up with two fingers"
+msgstr "İki parmakla yukarı kaydır"
+
+#: actions.py:32
+msgid "Swipe down with two fingers"
+msgstr "İki parmakla aşağı kaydır"
+
+#: actions.py:32
+msgid "Swipe left with three fingers"
+msgstr "Üç parmakla sola kaydır"
+
+#: actions.py:33
+msgid "Swipe right with three fingers"
+msgstr "Üç parmakla sağa kaydır"
+
+#: actions.py:33
+msgid "Swipe up with three fingers"
+msgstr "Üç parmakla yukarı kaydır"
+
+#: actions.py:34
+msgid "Swipe down with three fingers"
+msgstr "Üç parmakla aşağı kaydır"
+
+#: actions.py:34
+msgid "Pinch (zoom out)"
+msgstr "İki parmakla kıstır (uzaklaştır)"
+
+#: actions.py:35
+msgid "Spread two fingers (zoom in)"
+msgstr "İki parmakla gerdir (yakınlaştır)"
+
+#: actions.py:35
+msgid "Turn two fingers to the right"
+msgstr "İki parmakla sağa çevir"
+
+#: actions.py:36
+msgid "Turn two fingers to the left"
+msgstr "İki parmakla sola çevir"
+
+#: actions.py:36
+msgid "Pen, light press"
+msgstr "Kalemle hafif bas"
+
+#: actions.py:37
+msgid "Pen, medium press"
+msgstr "Kalemle orta şiddetle bas"
+
+#: actions.py:37
+msgid "Pen, hard press"
+msgstr "Kalemle sert bas"
+
+#: actions.py:89
+msgid "Click"
+msgstr "Tıkla"
+
+#: actions.py:90
+msgid "Double-click"
+msgstr "Çift tıkla"
+
+#: actions.py:91
+msgid "Right-click"
+msgstr "Sağ tıkla"
+
+#: actions.py:92
+msgid "Hover, and say what appears"
+msgstr "Fareyle üzerine gel ve görüneni söyle"
+
+#: actions.py:93
+msgid "Move the mouse here"
+msgstr "Fareyi buraya taşı"
+
+#: actions.py:96
+msgid "Start a drag here, then choose Drop on another item"
+msgstr "Burada sürükleme başlat, sonra başka bir öğe üzerinde Bırak'ı seç"
+
+#: actions.py:99
+#, python-brace-format
+msgid "Drop here what is being dragged ({name})"
+msgstr "Sürüklenen şeyi buraya bırakın ({name})"
+
+#: actions.py:101
+msgid "Cancel the drag"
+msgstr "Sürüklemeyi iptal et"
+
+#: actions.py:103
+msgid "Drag it a little or a lot, in a direction..."
+msgstr "Bir yöne doğru biraz veya çok sürükleyin..."
+
+#: actions.py:104
+msgid "Press and hold..."
+msgstr "Basılı tutd..."
+
+#: actions.py:105
+msgid "Set it to a number (a knob, dial or slider)..."
+msgstr "Bir sayıya ayarlayın (bir düğme, kadran veya kaydırıcı)..."
+
+#: actions.py:106
+msgid "Work it with the arrow keys (a knob, dial or slider)"
+msgstr "Yön tuşlarıyla çalışın (bir düğme, kadran veya kaydırıcı)"
+
+#: actions.py:110
+msgid "Write on the line next to this label (a scanned form)..."
+msgstr "Bu etiketin yanındaki satıra (taranmış form) yazın..."
+
+#: actions.py:113
+msgid "Touch or pen gesture here..."
+msgstr "Buraya dokun veya kalem hareketi yap......"
+
+#: actions.py:114
+msgid "Pointer mode from here"
+msgstr "Buradan işaretçi modu"
+
+#: actions.py:119
+msgid "VisionMate actions"
+msgstr "VisionMate eylemleri"
+
+#: actions.py:119
+#, python-brace-format
+msgid "What to do with {name}?"
+msgstr "{name} ile ne yapılacak?"
+
+#: actions.py:131
+msgid "the place under the pointer"
+msgstr "işaretçinin altındaki yer"
+
+#: actions.py:149 overlayglue.py:272
+#, python-brace-format
+msgid "Mouse moved to {name}"
+msgstr "Fare {name}ögesine taşındı"
+
+#: actions.py:177 overlayglue.py:211
+msgid "Could not read this window."
+msgstr "Bu pencere okunamadı."
+
+#: actions.py:185
+#, python-brace-format
+msgid "Appeared: {text}"
+msgstr "Görünen: {text}"
+
+#: actions.py:188
+msgid "Nothing appeared"
+msgstr "Hiçbir şey görünmedi"
+
+#: actions.py:197
+#, python-brace-format
+msgid "Dragging {name}. Open the actions on another item and choose Drop."
+msgstr ""
+"{name} sürükleniyor. Başka bir öğedeki eylemleri açın ve Bırak'ı seçin."
+
+#: actions.py:202
+msgid "Drag cancelled"
+msgstr "Sürükleme iptal edildi"
+
+#: actions.py:212
+#, python-brace-format
+msgid "Dragged {what} onto {name}"
+msgstr "{what}, {name} üzerine sürüklendi."
+
+#: actions.py:218
+msgid "Right a little"
+msgstr "Biraz sağa"
+
+#: actions.py:218
+msgid "Right a lot"
+msgstr "Çok sağa"
+
+#: actions.py:219
+msgid "Left a little"
+msgstr "Biraz sola"
+
+#: actions.py:219
+msgid "Left a lot"
+msgstr "Çok sola"
+
+#: actions.py:220
+msgid "Up a little"
+msgstr "Biraz yukarı"
+
+#: actions.py:220
+msgid "Up a lot"
+msgstr "Çok yukarı"
+
+#: actions.py:221
+msgid "Down a little"
+msgstr "Biraz aşağı"
+
+#: actions.py:221
+msgid "Down a lot"
+msgstr "Çok aşağı"
+
+#: actions.py:224
+msgid "VisionMate drag"
+msgstr "VisionMate sürükleme"
+
+#: actions.py:224
+#, python-brace-format
+msgid "Drag {name}:"
+msgstr "{name} ögesini sürükle:"
+
+#: actions.py:235
+#, python-brace-format
+msgid "Dragged {name}: {how}"
+msgstr "{name} sürüklendi: {how}"
+
+#: actions.py:241
+msgid "For 3 seconds"
+msgstr "Üç saniye için"
+
+#: actions.py:241
+msgid "For 5 seconds"
+msgstr "Beş saniye için"
+
+#: actions.py:241
+msgid "For 10 seconds"
+msgstr "On saniye için"
+
+#: actions.py:241
+msgid "For 15 seconds"
+msgstr "15 saniye için"
+
+#: actions.py:243
+msgid "VisionMate press and hold"
+msgstr "VisionMate basılı tutma"
+
+#: actions.py:243
+#, python-brace-format
+msgid "Press and hold {name}:"
+msgstr "{name} ögesini basılı tutun:"
+
+#: actions.py:256
+msgid "Holding. NVDA+Alt+X lets go."
+msgstr "Basılı tutuluyor. Bırakmak için NVDA+Alt+X bas."
+
+#: actions.py:266 pointermode.py:158
+msgid "Let go"
+msgstr "Bırak"
+
+#: actions.py:281
+msgid "VisionMate set to a number"
+msgstr "VisionMate bir sayıya ayarlandı"
+
+#: actions.py:281
+#, python-brace-format
+msgid "Set {name} to which number? For example: 35"
+msgstr "{name} hangi sayıya ayarlansın? Örneğin: 35"
+
+#: actions.py:287
+msgid "That is not a number."
+msgstr "Bu bir sayı değil."
+
+#: actions.py:315
+#, python-brace-format
+msgid "{name} set to {value}"
+msgstr "{name}, {value} olarak ayarlandı."
+
+#: actions.py:321
+#, python-brace-format
+msgid ""
+"No number shows next to {name}, so it was left as it is. Try Work it with "
+"the arrow keys."
+msgstr ""
+"{name} ögesinin yanında bir sayı gösterilmediğinden olduğu gibi bırakıldı. "
+"yön tuşlarıyla çalışmayı deneyin."
+
+#: actions.py:354
+#, python-brace-format
+msgid "{name} is now {value}"
+msgstr "{name} şimdi {value}"
+
+#: actions.py:358
+#, python-brace-format
+msgid "{name} did not move. It shows {value}."
+msgstr "{name} taşınmadı. {value} gösteriyor."
+
+#: actions.py:361
+#, python-brace-format
+msgid "Stopped. {name} shows {value}."
+msgstr "Durdu. {name}, {value} gösteriyor."
+
+#: actions.py:386
+#, python-brace-format
+msgid "No line or box to write on was found next to {name}."
+msgstr "{name} ögesinin yanında yazılacak satır veya kutu bulunamadı."
+
+#: actions.py:396
+msgid "to the right of"
+msgstr "Şunun sağına: "
+
+#: actions.py:396
+msgid "under"
+msgstr "şunun altında: "
+
+#: actions.py:396
+msgid "above"
+msgstr "şunun üstünde: "
+
+#: actions.py:399
+msgid "VisionMate write on the form"
+msgstr "VisionMate forma yazar"
+
+#: actions.py:400
+#, python-brace-format
+msgid "A line is {place} {name}. What should be typed there?"
+msgstr "{place} konumundaki {name} satırına ne yazılacak?"
+
+#: actions.py:422
+msgid "Typed, and it shows on the page."
+msgstr "Yazıldı ve sayfada gösteriliyor."
+
+#: actions.py:425
+msgid ""
+"Typed, but VisionMate cannot see it on the page. The program may need its "
+"typing tool first."
+msgstr ""
+"Yazıldı ancak VisionMate bunu sayfada göremiyor. Programın önce yazma "
+"aracına ihtiyacı olabilir."
+
+#: actions.py:436
+msgid "VisionMate touch and pen"
+msgstr "VisionMate dokunma ve kalem"
+
+#: actions.py:436
+msgid "Which gesture, at the pointer's place?"
+msgstr "İşaretçinin bulunduğu yerde hangi hareket?"
+
+#: actions.py:451
+msgid ""
+"Windows on this computer does not allow a pen to be simulated. It needs "
+"Windows 10 version 1809 or later."
+msgstr ""
+"Bu bilgisayardaki Windows, kalem davranışına izin vermiyor. Windows 10 sürüm "
+"1809 veya üzeri gerekiyor."
+
+#: actions.py:455
+msgid "Windows did not allow the touch."
+msgstr "Windows dokunmaya izin vermedi."
+
+#: actions.py:458
+#, python-brace-format
+msgid "Done: {gesture}"
+msgstr "Bitti: {gesture}"
+
+#: assist.py:56
+msgid "VisionMate is not working on anything."
+msgstr "VisionMate hiçbir şey üzerinde çalışmıyor."
+
+#: assist.py:60
+msgid "getting ready"
+msgstr "hazırlanıyor"
+
+#: assist.py:60 assist.py:62
+msgid "looking at the picture"
+msgstr "görsele bakılıyor"
+
+#: assist.py:61
+msgid "reading the text with OCR"
+msgstr "metin OCR ile okunuyor"
+
+#: assist.py:63
+msgid "the answer is coming"
+msgstr "yanıt geliyor"
+
+#: assist.py:67
+#, python-brace-format
+msgid "{what}, {seconds} seconds so far: {stage}."
+msgstr "{what}, {seconds} saniye kaldı: {stage}."
+
+#: assist.py:87
+msgid "Stopped"
+msgstr "Durduruldu"
+
+#: assist.py:89
+msgid "Nothing to stop"
+msgstr "Durdurulacak birşey yok"
+
+#: assist.py:131
+msgid ""
+"This window tells NVDA little. NVDA+Alt+Y shows it as a list, on its most "
+"useful item."
+msgstr ""
+"Bu pencere NVDA'ya az bilgi veriyor. En kullanışlı öğeye odaklanan bir liste "
+"görünümü için NVDA+Alt+Y basın."
+
+#: assist.py:132
+msgid ""
+"Nothing has the focus in this dialog. NVDA+Alt+Y puts you on its most useful "
+"item."
+msgstr ""
+"Bu iletişim kutusunda hiçbir şeyin odak noktası yok. en kullanışlı öğeye "
+"gitmek için NVDA+Alt+Y basın."
+
+#: assist.py:133
+msgid "This has no name. NVDA+Alt+Y names it from its picture."
+msgstr "Bunun adı yok. Görselinden adlandırmak için NVDA+Alt+Y basın."
+
+#: assist.py:171
+#, python-brace-format
+msgid "Help offers back on in {app}"
+msgstr "{app} uygulamasında yardım önerileri açıldı."
+
+#: assist.py:175
+#, python-brace-format
+msgid ""
+"No more help offers in {app}. Press NVDA+Alt+Y twice there to have them back."
+msgstr ""
+"{app} uygulamasında yardım önerileri kapalı. Açmak için iki kez NVDA+Alt+Y "
+"basın."
+
+#: assist.py:216
+msgid "No picture found in this window."
+msgstr "Bu pencerede görsel bulunamadı."
+
+#: assist.py:219 assist.py:231
+msgid "describing the newest picture"
+msgstr "en yeni görsel betimleniyor"
+
+#: assist.py:246
+#, python-brace-format
+msgid "I will remember: {fact}"
+msgstr "hatırlayacağım: {fact}"
+
+#: assist.py:250
+#, python-brace-format
+msgid "I remember: {items}"
+msgstr "Hatırlıyorum: {items}"
+
+#: assist.py:252
+msgid "I do not remember anything about you yet."
+msgstr "Henüz senin hakkında hiçbir şey hatırlamıyorum."
+
+#: assist.py:256
+msgid "I forgot everything you asked me to remember."
+msgstr "Hatırlamamı istediğin her şeyi unuttum."
+
+#: assist.py:260
+#, python-brace-format
+msgid "Forgotten: {items}"
+msgstr "Unutuldu: {items}"
+
+#: assist.py:262
+msgid "I do not remember anything like that."
+msgstr "Böyle bir şey hatırlamıyorum."
+
+#: assist.py:278
+msgid "The vision data is not installed yet, so there is nothing to copy."
+msgstr "Görüntü verileri henüz yüklenmediğinden kopyalanacak hiçbir şey yok."
+
+#: background.py:139
+msgid "Still working"
+msgstr "Hâlâ çalışıyor"
+
+#: colours.py:37
+msgid "black"
+msgstr "siyah"
+
+#: colours.py:37
+msgid "dark grey"
+msgstr "koyu gri"
+
+#: colours.py:37
+msgid "grey"
+msgstr "gri"
+
+#: colours.py:37
+msgid "light grey"
+msgstr "açık gri"
+
+#: colours.py:38
+msgid "white"
+msgstr "beyaz"
+
+#: colours.py:38
+msgid "dark red"
+msgstr "koyu kırmızı"
+
+#: colours.py:38
+msgid "red"
+msgstr "kırmızı"
+
+#: colours.py:38
+msgid "pink"
+msgstr "pembe"
+
+#: colours.py:38
+msgid "hot pink"
+msgstr "sıcak pembe"
+
+#: colours.py:39
+msgid "orange"
+msgstr "Turuncu"
+
+#: colours.py:39
+msgid "brown"
+msgstr "kahverengi"
+
+#: colours.py:39
+msgid "beige"
+msgstr "bej"
+
+#: colours.py:39
+msgid "tan"
+msgstr "bronz"
+
+#: colours.py:39
+msgid "yellow"
+msgstr "sarı"
+
+#: colours.py:40
+msgid "gold"
+msgstr "altın sarısı"
+
+#: colours.py:40
+msgid "olive"
+msgstr "zeytin yeşili"
+
+#: colours.py:40
+msgid "light green"
+msgstr "açık yeşil"
+
+#: colours.py:40
+msgid "green"
+msgstr "yeşil"
+
+#: colours.py:41
+msgid "dark green"
+msgstr "koyu yeşil"
+
+#: colours.py:41
+msgid "teal"
+msgstr "koyu cam göbeği rengi"
+
+#: colours.py:41
+msgid "turquoise"
+msgstr "turkuaz"
+
+#: colours.py:41
+msgid "light blue"
+msgstr "açık mavi"
+
+#: colours.py:42
+msgid "sky blue"
+msgstr "gök mavisi"
+
+#: colours.py:42
+msgid "blue"
+msgstr "mavi"
+
+#: colours.py:42
+msgid "navy blue"
+msgstr "lacivert"
+
+#: colours.py:42
+msgid "purple"
+msgstr "mor"
+
+#: colours.py:43
+msgid "lavender"
+msgstr "lavanta"
+
+#: colours.py:43
+msgid "magenta"
+msgstr "macenta"
+
+#: colours.py:43
+msgid "maroon"
+msgstr "kestane rengi"
+
+#: colours.py:43
+msgid "cream"
+msgstr "krem rengi"
+
+#: colours.py:98
+#, python-brace-format
+msgid "{colour} {percent} percent"
+msgstr "{colour} {percent} percent"
+
+#: colours.py:100
+#, python-brace-format
+msgid "Measured colours: {colours}."
+msgstr "Ölçülen renkler: {colours}."
+
+#: common.py:430
+msgid ""
+"The screen curtain is on and VisionMate cannot see this. Please turn the "
+"screen curtain off with NVDA+Control+Escape and try again."
+msgstr ""
+"Ekran perdesi açık ve VisionMate bunu göremiyor. Lütfen ekran perdesini "
+"NVDA+Control+Escape tuşlarıyla kapatıp tekrar deneyin."
+
+#: controller.py:42
+msgid "No game controller is connected."
+msgstr "Oyun kumandası bağlı değil."
+
+#: controller.py:53
+msgid ""
+"Controller mode. Left stick moves the pointer, A clicks, B right-clicks, Y "
+"says what is there. View and Menu together to leave."
+msgstr ""
+"Kumanda modu. Sol çubuk işaretçiyi hareket ettirir, A tıklar, B sağ tıklar, "
+"Y orada ne olduğunu söyler. Çıkmak için Görünüm ve Menü düğmelerine birlikte "
+"basın."
+
+#: controller.py:56
+msgid "Controller mode off"
+msgstr "Kumanda modu kapalı"
+
+#: controller.py:83
+msgid "Game controller disconnected"
+msgstr "Oyun kumandası bağlı değil"
+
+#: controller.py:91
+msgid ""
+"Game controller connected. Hold View and Menu together for controller mode."
+msgstr ""
+"Oyun kumandası bağlı. kumanda modu için Görünüm ve Menü'yü birlikte basılı "
+"tutun."
+
+#: dialogs.py:25
+msgid ""
+"How to use VisionMate:\n"
+"NVDA+Alt+A: describe the current element.\n"
+"NVDA+Alt+W: describe the current window.\n"
+"NVDA+Alt+F: describe the whole screen.\n"
+"NVDA+Alt+D: describe the image or image file on the clipboard.\n"
+"Press a command once to hear a quick description. Press it twice quickly to "
+"get a detailed description in a window you can read, copy, save and close, "
+"and where you can ask questions about the image.\n"
+"NVDA+Alt+O: open the overlay, which makes a window NVDA cannot read into a "
+"list of its texts and icons. Press Enter on an item to click it, and Escape "
+"to close. Control+Alt+arrows move in tables.\n"
+"NVDA+Alt+E: find something in the current window, like the Save button, and "
+"click it.\n"
+"NVDA+Alt+G: turn automatic descriptions on or off. When on, images that have "
+"no label are described as you read web pages and documents.\n"
+"NVDA+Alt+B: turn button names on or off. When on, buttons that have no name "
+"are named from their icon.\n"
+"NVDA+Alt+N: give your own name to the current button, or to the current item "
+"in the overlay.\n"
+"NVDA+Alt+P: hear how far a description is. NVDA+Alt+X: stop it.\n"
+"NVDA+Alt+U: pointer mode, to work the mouse with the arrow keys. NVDA+Alt+Q: "
+"controller mode.\n"
+"NVDA+Alt+Y: take the help VisionMate offers where a window tells NVDA "
+"little.\n"
+"Press Control to stop speaking.\n"
+"VisionMate uses AI, and AI can make mistakes, so please double-check "
+"anything important.\n"
+"Everything runs on your computer. Images are never sent to the internet."
+msgstr ""
+"VisionMate nasıl kullanılır?:\n"
+"NVDA+Alt+A: geçerli öğeyi betimler.\n"
+"NVDA+Alt+W: geçerli pencereyi betimler.\n"
+"NVDA+Alt+F: tüm ekranı betimler.\n"
+"NVDA+Alt+D: panodaki görüntüyü veya görüntü dosyasını betimler.\n"
+"Kısa bir betimleme dinlemek için bir komuta bir kez basın. Okuyabileceğiniz, "
+"kopyalayabileceğiniz, kaydedebileceğiniz, kapatabileceğiniz ve görsel "
+"hakkında sorular sorabileceğiniz bir pencerede ayrıntılı bir betimleme için "
+"iki kez hızlıca basın.\n"
+"NVDA+Alt+O: NVDA'nın metin ve simge listesini okuyamadığı penceredeki "
+"ögeleri okunabilir biçimde sunan bir arayüz açar. Bir öğeye tıklamak için "
+"Enter, kapatmak için Escape basın. Control+Alt+yön tuşları tablolarda "
+"hareket eder.\n"
+"NVDA+Alt+E: geçerli pencerede Kaydet düğmesi gibi bir şey bulup tıklar.\n"
+"NVDA+Alt+G: Otomatik betimlemeyi açar veya kapatır. Açık olduğunda siz web "
+"sayfalarını ve belgeleri okurken etiketi olmayan görseller betimlenir.\n"
+"NVDA+Alt+B: düğme adlandırmayı açar veya kapatır. Açıkken, adı olmayan "
+"düğmeler simgelerine göre adlandırılır.\n"
+"NVDA+Alt+N: geçerli düğmeye veya arayüzdeki geçerli öğeye belirlediğiniz adı "
+"verin.\n"
+"NVDA+Alt+P: betimlemenin ne aşamada olduğunu duyun. NVDA+Alt+X: işlemi "
+"durdurun.\n"
+"NVDA+Alt+U: işaretçi modu, fareyi ok tuşlarıyla çalıştırmak için. "
+"NVDA+Alt+Q: kumanda modu.\n"
+"NVDA+Alt+Y: NVDA'ya yeterli bilgi sağlamayan pencerelerde VisionMate'in "
+"sunduğu yardımdan yararlanın.\n"
+"Konuşmayı durdurmak için Kontrol'a basın.\n"
+"VisionMate yyz kullanır ve yz hata yapabilir; bu nedenle lütfen önemli olan "
+"her şeyi tekrar kontrol edin.\n"
+"Her şey bilgisayarınızda çalışır. Görseller hiçbir zaman internete "
+"gönderilmez."
+
+#: dialogs.py:72
+#, python-brace-format
+msgid ""
+"A new version of the VisionMate vision data is available ({size} MB). Press "
+"Enter to download it now."
+msgstr ""
+"VisionMate görüntü verilerinin yeni bir sürümü var ({size} MB). Şimdi "
+"indirmek için Enter basın."
+
+#: dialogs.py:78
+#, python-brace-format
+msgid ""
+"Welcome to VisionMate. VisionMate describes images, screens and on-screen "
+"elements fully offline, on your own computer.\n"
+"\n"
+"To work, VisionMate needs its vision data ({size} MB). It is downloaded only "
+"once. Press Enter to download it now."
+msgstr ""
+"VisionMate'e hoş geldiniz. VisionMate, görselleri, ekranları ve ekrandaki "
+"öğeleri tamamen çevrimdışı olarak kendi bilgisayarınızda tanımlar.\n"
+"\n"
+"VisionMate'in çalışması için görüntü verilerine ({size} MB) ihtiyacı var. "
+"Yalnızca bir kez indirilir. Şimdi indirmek için Enter basın."
+
+#: dialogs.py:92
+#, python-brace-format
+msgid ""
+"A portable copy of the vision data is on drive {drive}. Choose From a "
+"portable copy to copy it from there instead of downloading."
+msgstr ""
+"Görüntü verilerinin taşınabilir bir kopyası {drive} sürücüsünde. İndirmek "
+"yerine oradan kopyalamak için \"Taşınabilir bir kopyadan\" seçeneğini seçin."
+
+#: dialogs.py:104
+#, python-brace-format
+msgid "&Download ({size} MB)"
+msgstr "İn&dir ({size} MB)"
+
+#: dialogs.py:106
+msgid "&Later"
+msgstr "&Sonra"
+
+#: dialogs.py:111
+msgid "From a &portable copy..."
+msgstr "&Taşınabilir bir kopyadan..."
+
+#: dialogs.py:153 dialogs.py:180
+msgid "&Cancel"
+msgstr "İ&ptal"
+
+#: dialogs.py:157
+msgid "Starting download."
+msgstr "İndirme başlatılıyor."
+
+#: dialogs.py:159
+msgid ""
+"Downloading the VisionMate vision data. Press Space to hear the progress."
+msgstr ""
+"VisionMate görüntü verileri indiriliyor. İlerlemeyi duymak için Space tuşuna "
+"basın."
+
+#: dialogs.py:171
+msgid "Choose the folder VisionMate portable, or its vision data folder"
+msgstr "VisionMate taşınabilir klasörünü veya görsel veri klasörünü seçin"
+
+#: dialogs.py:184
+msgid "Copying the vision data."
+msgstr "Görüntü verileri kopyalanıyor."
+
+#: dialogs.py:185
+msgid ""
+"Copying the vision data from the portable copy. Press Space to hear the "
+"progress."
+msgstr ""
+"Görüntü verileri taşınabilir kopyadan kopyalanıyor. İlerlemeyi duymak için "
+"Space tuşuna basın."
+
+#: dialogs.py:192 moredialogs.py:222
+#, python-brace-format
+msgid "Copying, {pct} percent."
+msgstr "Kopyalanıyor, yüzde {pct}."
+
+#: dialogs.py:210 dialogs.py:261 dialogs.py:273 moredialogs.py:50
+msgid "&Close"
+msgstr "&Kapat"
+
+#: dialogs.py:212
+msgid "The vision data was copied. VisionMate is ready to use."
+msgstr "Görüntü verileri kopyalandı. VisionMate kullanıma hazır."
+
+#: dialogs.py:223
+#, python-brace-format
+msgid "Downloading, {pct} percent, {done} of {total} MB."
+msgstr "İndiriliyor, yüzde {pct}, {done} bölü {total} MB."
+
+#: dialogs.py:230
+#, python-brace-format
+msgid "Preparing the data, {pct} percent."
+msgstr "Veriler hazırlanıyor, yüzde {pct}."
+
+#: dialogs.py:235
+#, python-brace-format
+msgid "The connection dropped. Trying again in {seconds} seconds."
+msgstr "Bağlantı kesildi. {seconds} saniye içinde tekrar deneniyor."
+
+#: dialogs.py:263
+msgid "Download complete. VisionMate is ready to use."
+msgstr "İndirme tamamlandı. VisionMate kullanıma hazır."
+
+#: dialogs.py:271
+msgid "&Try again"
+msgstr "&Yeniden dene"
+
+#: dialogs.py:277
+msgid ""
+"The download did not finish because Windows could not confirm the secure "
+"connection to the download server.\n"
+"\n"
+"This usually happens when the PC's date and time are wrong, when Windows "
+"Update hasn't run for a while, or when antivirus or a company network checks "
+"secure connections. Fix the date and time or run Windows Update, then press "
+"Enter to try again. The download continues from where it stopped."
+msgstr ""
+"Windows, indirme sunucusuyla güvenli bağlantıyı onaylayamadığı için indirme "
+"işlemi tamamlanmadı.\n"
+"\n"
+"Bu genellikle bilgisayarın tarihi ve saati yanlış olduğunda, Windows Update "
+"bir süredir çalışmadığında veya antivirüs ya da şirket ağı güvenli "
+"bağlantıları kontrol ettiğinde meydana gelir. Tarihi ve saati düzeltin veya "
+"Windows Update'i çalıştırın ve tekrar denemek için Enter basın. İndirme "
+"kaldığı yerden devam eder."
+
+#: dialogs.py:287
+#, python-brace-format
+msgid ""
+"The download did not finish: {error}\n"
+"\n"
+"Check your internet connection and press Enter to try again. The download "
+"continues from where it stopped."
+msgstr ""
+"İndirme tamamlanamadı: {error}\n"
+"\n"
+"İnternet bağlantınızı kontrol edin ve tekrar denemek için Enter basın. "
+"İndirme kaldığı yerden devam eder."
+
+#: dialogs.py:298
+#, python-brace-format
+msgid ""
+"There is not enough free space on drive {drive}. VisionMate needs about "
+"{needed} MB free, and there is {free} MB free.\n"
+"\n"
+"Free some space, then press Enter to try again."
+msgstr ""
+"{drive} sürücüsünde yeterli boş alan yok. VisionMate için yaklaşık {needed} "
+"MB boş alan gerekiyor ve şu anda kullanılabilir boş alan {free} MB.\n"
+"\n"
+"biraz alan boşaltıp tekrar deneyin."
+
+#: dialogs.py:309
+msgid "Download cancelled."
+msgstr "İndirme iptal edildi."
+
+#: dialogs.py:320 dialogs.py:408
+msgid "VisionMate description"
+msgstr "VisionMate betimlemesi"
+
+#: dialogs.py:331
+msgid "&Question about this image:"
+msgstr "Bu görselle ilgili &soru:"
+
+#: dialogs.py:335
+msgid "As&k"
+msgstr "&sor"
+
+#: dialogs.py:344
+msgid "Describe &people"
+msgstr "&Kişileri betimle"
+
+#: dialogs.py:345
+msgid ""
+"Describe the people in this image: how many, what they look like, what they "
+"wear and do."
+msgstr ""
+"Bu resimdeki insanları betimle: kaç kişiler, nasıl görünüyorlar, ne "
+"giyiyorlar ve ne yapıyorlar?"
+
+#: dialogs.py:347
+msgid "Describe c&olours"
+msgstr "&Renkleri betimle"
+
+#: dialogs.py:347
+msgid "What are the main colours in this image, and where are they?"
+msgstr "Bu görseldeki ana renkler ve konumları."
+
+#: dialogs.py:349
+msgid "&Where is..."
+msgstr "&konumları."
+
+#: dialogs.py:349
+msgid "Where is the "
+msgstr "Nerede "
+
+#: dialogs.py:360
+msgid "&Copy"
+msgstr "&Kopyala"
+
+#: dialogs.py:362
+msgid "C&lose"
+msgstr "&Kapat"
+
+#: dialogs.py:364
+msgid "&Save..."
+msgstr "Ka&ydet..."
+
+#: dialogs.py:414
+msgid "Save description"
+msgstr "Betimlemeyi kaydet"
+
+#: dialogs.py:415
+msgid "Text files (*.txt)|*.txt"
+msgstr "Metin dosyaları (*.txt)|*.txt"
+
+#: dialogs.py:426
+#, python-brace-format
+msgid "Could not save: {error}"
+msgstr "Kaydedilemedi: {error}"
+
+#: dialogs.py:429
+#, python-brace-format
+msgid "Saved {name}"
+msgstr "{name} kaydedildi"
+
+#: dialogs.py:437
+#, python-brace-format
+msgid ""
+"\n"
+"\n"
+"Question: {question}\n"
+"Answer: {answer}"
+msgstr ""
+"\n"
+"\n"
+"Soru: {question}\n"
+"Yanıt: {answer}"
+
+#: findonscreen.py:110
+msgid "at the top left"
+msgstr "sol üstte"
+
+#: findonscreen.py:110
+msgid "at the top"
+msgstr "üstte"
+
+#: findonscreen.py:110
+msgid "at the top right"
+msgstr "sağ üstte"
+
+#: findonscreen.py:112
+msgid "on the left"
+msgstr "solda"
+
+#: findonscreen.py:112
+msgid "in the middle"
+msgstr "ortada"
+
+#: findonscreen.py:112
+msgid "on the right"
+msgstr "Sağda"
+
+#: findonscreen.py:114
+msgid "at the bottom left"
+msgstr "sol altta"
+
+#: findonscreen.py:114
+msgid "at the bottom"
+msgstr "altta"
+
+#: findonscreen.py:114
+msgid "at the bottom right"
+msgstr "sağ altta"
+
+#: hardware.py:85
+#, python-brace-format
+msgid ""
+"This computer has {gb} GB of memory. VisionMate uses about 3 GB while it is "
+"ready, so it may be slow, and other programs may slow down. You can turn off "
+"\"Get ready when NVDA starts\" in VisionMate settings to save memory."
+msgstr ""
+"Bu bilgisayarda {gb} GB bellek var. VisionMate hazırken yaklaşık 3 GB "
+"kullanır, bu nedenle yavaş olabilir ve diğer programlar da yavaşlayabilir. "
+"Bellekten tasarruf etmek için VisionMate ayarlarında \"NVDA başladığında "
+"hazır olun\" seçeneğini kapatabilirsiniz."
+
+#: hardware.py:92
+msgid ""
+"No graphics chip was found that VisionMate can use, so descriptions will run "
+"on the processor and may take 5 to 15 seconds."
+msgstr ""
+"VisionMate'in kullanabileceği grafik yongası bulunamadı, bu nedenle "
+"betimlemeler işlemcide hazırlanacak ve 5 - 15 saniye sürebilir."
+
+#: humancheck.py:42
+msgid ""
+"Human check: a box to tick. Use Click on the box; often that is all it asks."
+msgstr ""
+"İnsan kontrolü: işaretlenecek bir kutu. Kutuya tıklayın; çoğu zaman tek "
+"istenen budur."
+
+#: humancheck.py:43
+msgid ""
+"Human check: a picture puzzle. Each square is numbered and described; press "
+"Space on the squares that match, then the Verify button."
+msgstr ""
+"İnsan kontrolü: bir resim bulmacası. Her kare numaralandırıldı ve "
+"betimlendi; Eşleşen karelerde boşluk çubuğuna, ardından Doğrula düğmesine "
+"basın."
+
+#: humancheck.py:45
+msgid ""
+"Human check: press and hold. Use the overlay's actions, Hold the button, on "
+"it."
+msgstr ""
+"İnsan kontrolü: basılı tutun. arayüzün eylemlerini kullanın, üzerindeki "
+"düğmeyi basılı tutun."
+
+#: humancheck.py:46
+msgid ""
+"Human check: a slider to drag. Use the overlay's actions, Drag, on the "
+"slider."
+msgstr ""
+"İnsan kontrolü: sürüklenecek bir kaydırıcı. Kaydırıcıdaki arayüzün "
+"eylemlerini (Sürükle) kullanın."
+
+#: humancheck.py:47
+msgid ""
+"Human check: characters to type from a picture. The characters are read by "
+"OCR and may be wrong."
+msgstr ""
+"İnsan kontrolü: bir resimden yazılacak karakterler. Karakterler OCR "
+"tarafından okunur ve hatalı olabilir."
+
+#: humancheck.py:48
+msgid "Human check: an audio challenge. Play it and type what you hear."
+msgstr "İnsan kontrolü: bir ses mücadelesi. Çalın ve duyduklarınızı yazın."
+
+#: humancheck.py:53
+msgid ""
+"It also has an audio way, which needs no sight: look for the audio or "
+"headphones button."
+msgstr ""
+"Görme gerektirmeyen bir ses yolu da var: ses veya kulaklık düğmesini arayın."
+
+#: moredialogs.py:36 moredialogs.py:88
+msgid "What VisionMate remembers"
+msgstr "VisionMate'in hatırladıkları"
+
+#: moredialogs.py:40
+msgid ""
+"VisionMate gives these to the vision data with every description and answer "
+"you ask for. They stay on this computer. In a description window you can "
+"also type \"remember that ...\", \"forget ...\" or \"what do you remember\"."
+msgstr ""
+"VisionMate, istediğiniz her açıklama ve yanıtta bu bilgileri görüntü "
+"verilerine iletir. Bilgiler bu bilgisayarda kalır. Açıklama penceresinde "
+"ayrıca \"remember that ...\" (şunu hatırla ...), \"forget ...\" (şunu "
+"unut ...) veya \"what do you remember\" (neleri hatırlıyorsun) "
+"yazabilirsiniz."
+
+#: moredialogs.py:47
+msgid "&Add..."
+msgstr "Ek&le..."
+
+#: moredialogs.py:48
+msgid "&Remove"
+msgstr "Kal&dır"
+
+#: moredialogs.py:49
+msgid "Remove a&ll"
+msgstr "&Tümünü kaldır"
+
+#: moredialogs.py:67
+msgid "Nothing yet"
+msgstr "Henüz hiçbir şey"
+
+#: moredialogs.py:72
+msgid ""
+"What should VisionMate remember? For example: I am colour blind, always name "
+"colours."
+msgstr ""
+"VisionMate neyi hatırlamalı? Örneğin: Ben renk körüyüm, her zaman renkleri "
+"adlandır."
+
+#: moredialogs.py:73
+msgid "Add a memory"
+msgstr "Bir talimat ekleyin"
+
+#: moredialogs.py:88
+msgid "Remove everything VisionMate remembers?"
+msgstr "VisionMate'in hatırladığı her şey kaldırılsın mı?"
+
+#: moredialogs.py:104
+msgid "How VisionMate answers"
+msgstr "VisionMate nasıl yanıt verir?"
+
+#: moredialogs.py:110
+msgid "&Instruction:"
+msgstr "&Talimat:"
+
+#: moredialogs.py:114
+msgid "&Text:"
+msgstr "&metin:"
+
+#: moredialogs.py:119
+msgid "&Restore this one"
+msgstr "Bunu &geri yükle"
+
+#: moredialogs.py:120
+msgid "Restore &all"
+msgstr "&Tümünü geri yükle"
+
+#: moredialogs.py:121
+msgid "OK"
+msgstr "Tamam"
+
+#: moredialogs.py:122 overlayglue.py:292
+msgid "Cancel"
+msgstr "İptal"
+
+#: moredialogs.py:153
+msgid "Restored"
+msgstr "Geri yüklendi"
+
+#: moredialogs.py:159
+msgid "All restored"
+msgstr "Tümü geri yüklendi"
+
+#: moredialogs.py:175
+msgid ""
+"VisionMate portable copy\r\n"
+"\r\n"
+"This folder holds the VisionMate add-on and its vision data, so another "
+"computer needs no download.\r\n"
+"\r\n"
+"1. On the other computer, open VisionMate.nvda-addon and install it in NVDA, "
+"then restart NVDA.\r\n"
+"2. When VisionMate's welcome window opens, choose \"From a portable copy\", "
+"and choose this folder. If this folder is on a flash drive, VisionMate finds "
+"it by itself.\r\n"
+"\r\n"
+"The vision data is licensed under the Apache License 2.0; its notice is in "
+"the vision data folder.\r\n"
+msgstr ""
+"VisionMate taşınabilir kopyası\r\n"
+"\r\n"
+"Bu klasörde VisionMate eklentisi ve görüntü verileri bulunur, dolayısıyla "
+"başka bir bilgisayarın indirilmesine gerek yok.\r\n"
+"\r\n"
+"1. Diğer bilgisayarda VisionMate.nvda-addon dosyasını açın ve NVDA'ya "
+"yükleyin, ardından NVDA'yı yeniden başlatın.\r\n"
+"2. VisionMate'in karşılama penceresi açıldığında, \"Taşınabilir bir "
+"kopyadan\" seçeneğini seçin ve bu klasörü seçin. Bu klasör bir flash "
+"sürücüdeyse VisionMate onu kendisi bulur.\r\n"
+"\r\n"
+"Görüntü verileri Apache Lisansı 2.0 kapsamında lisanslanmıştır; bildirimi "
+"vizyon data klasöründe bulunabilir.\r\n"
+
+#: moredialogs.py:190
+msgid "Where should the portable copy go? For example a flash drive"
+msgstr "Taşınabilir kopya nereye gitmeli? Örneğin bir flash sürücü"
+
+#: moredialogs.py:206
+#, python-brace-format
+msgid ""
+"Not enough space there: the copy needs {needed} MB and {free} MB is free."
+msgstr ""
+"Burada yeterli alan yok: kopya için {needed} MB gerekli, şu anda {free} MB "
+"boş alan var."
+
+#: moredialogs.py:210
+msgid "VisionMate portable copy"
+msgstr "VisionMate taşınabilir kopyası"
+
+#: moredialogs.py:210
+msgid "Copying..."
+msgstr "Kopyalanıyor..."
+
+#: moredialogs.py:236
+msgid "Portable copy cancelled."
+msgstr "Taşınabilir kopya iptal edildi."
+
+#: moredialogs.py:242
+#, python-brace-format
+msgid "The portable copy failed: {error}"
+msgstr "Taşınabilir kopya başarısız oldu: {error}"
+
+#: moredialogs.py:246
+#, python-brace-format
+msgid "The portable copy is ready in {folder}."
+msgstr "Taşınabilir kopya {folder} içinde hazır."
+
+#: overlay.py:315 overlay.py:799
+msgid "Nothing found in this window."
+msgstr "Bu pencerede hiçbir şey bulunamadı."
+
+#: overlay.py:376
+#, python-brace-format
+msgid "{name} icon"
+msgstr "{name} simgesi"
+
+#: overlay.py:384
+#, python-brace-format
+msgid "{item}, marked in red"
+msgstr "{item} kırmızıyla işaretlendi"
+
+#: overlay.py:392
+#, python-brace-format
+msgid "Square {number}: {name}"
+msgstr "Kare {number}: {name}"
+
+#: overlay.py:394
+#, python-brace-format
+msgid "Square {number}, describing"
+msgstr "kare {number}, betimleniyor"
+
+#: overlay.py:400
+#, python-brace-format
+msgid "{name} button"
+msgstr "{name} düğme"
+
+#: overlay.py:400
+msgid "button, naming"
+msgstr "Düğme adlandırılıyor"
+
+#: overlay.py:402
+msgid "icon, naming"
+msgstr "Simge adlandırılıyor"
+
+#: overlay.py:406
+#, python-brace-format
+msgid "{text} button"
+msgstr "{text} düğmesi"
+
+#: overlay.py:409
+#, python-brace-format
+msgid "{text} edit field"
+msgstr "{text} düzenleme alanı"
+
+#: overlay.py:409
+msgid "edit field"
+msgstr "düzenleme alanı"
+
+#: overlay.py:412
+#, python-brace-format
+msgid "{text} heading"
+msgstr "{text} başlığı"
+
+#: overlay.py:415
+#, python-brace-format
+msgid "{text} link"
+msgstr "{text} bağlantısı"
+
+#: overlay.py:418
+msgid "checked"
+msgstr "işaretli"
+
+#: overlay.py:418
+msgid "not checked"
+msgstr "işaretli değil"
+
+#: overlay.py:421
+#, python-brace-format
+msgid "{text} checkbox, {state}"
+msgstr "{text} onay kutusu, {state}"
+
+#: overlay.py:423
+#, python-brace-format
+msgid "{text} radio button, {state}"
+msgstr "{text} seçim düğmesi, {state}"
+
+#: overlay.py:431
+msgid "Dialog"
+msgstr "İletişim kutusu"
+
+#: overlay.py:431
+msgid "Panel"
+msgstr "Panel"
+
+#: overlay.py:431
+msgid "Top bar"
+msgstr "Üst çubuk"
+
+#: overlay.py:431
+msgid "Bottom bar"
+msgstr "Alt çubuk"
+
+#: overlay.py:432
+msgid "Left panel"
+msgstr "Sol panel"
+
+#: overlay.py:432
+msgid "Right panel"
+msgstr "Sağ panel"
+
+#: overlay.py:432
+msgid "Main area"
+msgstr "Ana alan"
+
+#: overlay.py:437
+#, python-brace-format
+msgid "{area}: {title}"
+msgstr "{area}: {title}"
+
+#: overlay.py:439
+#, python-brace-format
+msgid "{area}, {count} items"
+msgstr "{area}, {count} öge"
+
+#: overlay.py:573
+#, python-brace-format
+msgid "{colour} colour"
+msgstr "{colour} rengi"
+
+#: overlay.py:613
+#, python-brace-format
+msgid "{title}, {count} items"
+msgstr "{title}, {count} öge"
+
+#: overlay.py:618
+#, python-brace-format
+msgid "{count} marked in red. R moves to them."
+msgstr "{count} öge kırmızı ile işaretlendi. R tuşuyla bunlara gidebilirsiniz."
+
+#: overlay.py:622
+#, python-brace-format
+msgid "Selected: {item}"
+msgstr "Seçilen: {item}"
+
+#: overlay.py:668
+#, python-brace-format
+msgid "Table, {rows} rows, {columns} columns"
+msgstr "tablo, {rows} satır, {columns} sütun"
+
+#: overlay.py:681
+msgid "more above and below"
+msgstr "Üstte ve altta devamı var"
+
+#: overlay.py:684
+msgid "more below"
+msgstr "Altta devamı var"
+
+#: overlay.py:687
+msgid "more above"
+msgstr "üstte devamı var"
+
+#: overlay.py:720
+msgid "VisionMate overlay"
+msgstr "VisionMate katmanı"
+
+#: overlay.py:807
+msgid "it looks selected"
+msgstr "seçilmiş görünüyor"
+
+#: overlay.py:807
+msgid "it is the usual next step"
+msgstr "bu olağan bir sonraki adımdır"
+
+#: overlay.py:808
+msgid "it is an empty field to type in"
+msgstr "yazılacak boş bir alan"
+
+#: overlay.py:808
+msgid "it is the biggest button"
+msgstr "bu en büyük düğme"
+
+#: overlay.py:809
+msgid "it is the first item"
+msgstr "bu ilk öğe"
+
+#: overlay.py:812
+#, python-brace-format
+msgid "Most useful here, because {why}. A for actions."
+msgstr "En kullanışlısı burada, çünkü {why}. Eylemler için A basın."
+
+#: overlay.py:824
+msgid "No item here."
+msgstr "Burada öğe yok."
+
+#: overlay.py:837
+msgid "No next item marked in red"
+msgstr "Kırmızıyla işaretlenmiş sonraki öğe yok"
+
+#: overlay.py:841
+msgid "No previous item marked in red"
+msgstr "Kırmızıyla işaretlenmiş önceki öğe yok"
+
+#: overlay.py:936
+msgid "No next heading"
+msgstr "Sonraki başlık yok"
+
+#: overlay.py:940
+msgid "No previous heading"
+msgstr "Önceki başlık yok"
+
+#: overlay.py:944
+msgid "No next button"
+msgstr "Sonraki düğme yok"
+
+#: overlay.py:948
+msgid "No previous button"
+msgstr "Önceki düğme yok"
+
+#: overlay.py:952
+msgid "No next edit field"
+msgstr "Sonraki düzenleme alanı yok"
+
+#: overlay.py:956
+msgid "No previous edit field"
+msgstr "Önceki düzenleme alanı yok"
+
+#: overlay.py:960
+msgid "No next checkbox"
+msgstr "Sonraki onay kutusu yok"
+
+#: overlay.py:964
+msgid "No previous checkbox"
+msgstr "Önceki onay kutusu yok"
+
+#: overlay.py:968
+msgid "No next link"
+msgstr "Sonraki bağlantı yok"
+
+#: overlay.py:972
+msgid "No previous link"
+msgstr "Önceki bağlantı yok"
+
+#: overlay.py:976
+msgid "No next area"
+msgstr "Sonraki alan yok"
+
+#: overlay.py:980
+msgid "No previous area"
+msgstr "Önceki alan yok"
+
+#: overlay.py:984
+msgid "No next table"
+msgstr "Sonraki tablo yok"
+
+#: overlay.py:988
+msgid "No previous table"
+msgstr "Önceki tablo yok"
+
+#: overlay.py:996
+msgid "Not in a table"
+msgstr "Bir tabloda değil"
+
+#: overlay.py:1001
+msgid "Edge of table"
+msgstr "Tablo sınırı"
+
+#: overlay.py:1006
+#, python-brace-format
+msgid "Row {row}, column {column}"
+msgstr "Satır {row}, sütun {column}"
+
+#: overlayglue.py:42
+msgid "This window has no location on screen."
+msgstr "Bu pencerenin ekranda konumu yok."
+
+#: overlayglue.py:51 settings.py:110
+msgid "Overlay"
+msgstr "Katman"
+
+#: overlayglue.py:64
+msgid "Could not open the overlay."
+msgstr "Katman açılamadı."
+
+#: overlayglue.py:190
+msgid "What are you looking for? For example: Save button"
+msgstr "Ne arıyorsunuz? Örneğin: Kaydet düğmesi"
+
+#: overlayglue.py:191 overlayglue.py:228
+msgid "VisionMate find on screen"
+msgstr "VisionMate ekranda bul"
+
+#: overlayglue.py:217
+#, python-brace-format
+msgid ""
+"Not found: {query}. This window has {count} items; NVDA+Alt+O lists them."
+msgstr ""
+"{query} bulunamadı. Bu pencerede {count} öğe var; görmek için NVDA+Alt+O bas."
+
+#: overlayglue.py:220
+#, python-brace-format
+msgid "{item}, {place}"
+msgstr "{item}, {place}"
+
+#: overlayglue.py:227
+#, python-brace-format
+msgid "{count} matches. Choose one:"
+msgstr "{count} eşleşen öge. Birini seçin:"
+
+#: overlayglue.py:281
+msgid "VisionMate found"
+msgstr "VisionMate tarafından bulunan"
+
+#: overlayglue.py:287
+msgid "&Click"
+msgstr "&Tıkla"
+
+#: overlayglue.py:289
+msgid "&Move the mouse there"
+msgstr "Fareyi oraya &götür"
+
+#: overlayglue.py:291
+msgid "M&ore..."
+msgstr "&Daha fazla..."
+
+#: photos.py:140
+msgid "Getting the photo"
+msgstr "Fotograf alınıyor"
+
+#: photos.py:153
+msgid "Could not get the photo from WinZapp."
+msgstr "Fotoğraf WinZapp'tan alınamadı."
+
+#: photos.py:368 photos.py:376
+#, python-brace-format
+msgid "Probably {name}"
+msgstr "Muhtemelen {name}"
+
+#: photos.py:383
+msgid "Name (leave empty to remove your name):"
+msgstr "Ad (belirlediğiniz adı silmek için boş bırakın):"
+
+#: photos.py:383
+msgid "VisionMate name"
+msgstr "VisionMate adlandırma"
+
+#: photos.py:395
+msgid "Name saved"
+msgstr "Ad kaydedildi"
+
+#: photos.py:395
+msgid "Name removed"
+msgstr "Ad kaldırıldı"
+
+#: pointermode.py:35
+msgid "mouse wheel"
+msgstr "fare tekerleği"
+
+#: pointermode.py:35
+msgid "dragging up and down"
+msgstr "yukarı ve aşağı sürüklemek"
+
+#: pointermode.py:35
+msgid "dragging sideways"
+msgstr "yanlara doğru sürüklemek"
+
+#: pointermode.py:36
+msgid "turning in a circle"
+msgstr "Daire içinde döndürmek"
+
+#: pointermode.py:126
+msgid ""
+"Pointer mode. Arrows move the mouse, Enter clicks, A for more, Escape to "
+"leave."
+msgstr ""
+"İşaretçi modu. Yön tuşları fareyi hareket ettirir, Enter tıklar, daha "
+"fazlası için A, çıkış Escape."
+
+#: pointermode.py:131
+msgid "Pointer mode off"
+msgstr "İşaretçi modu kapalı"
+
+#: pointermode.py:163
+msgid "Holding. Move with the arrows, Space lets go."
+msgstr "Sürükleniyor. Yön tuşlarıyla hareket edin, boşluk çubuğuyla bırakın."
+
+#: pointermode.py:174
+msgid "Middle of the window"
+msgstr "Pencerenin ortası"
+
+#: pointermode.py:181
+msgid "Game mouse on: the arrows move the mouse the way a game reads it."
+msgstr ""
+"Oyun faresi açık: Yön tuşları fareyi oyunun okuduğu şekilde hareket ettirir."
+
+#: pointermode.py:183
+msgid "Game mouse off"
+msgstr "Oyun faresi kapalı"
+
+#: pointermode.py:217
+msgid "Nothing"
+msgstr "Hiç bir şey"
+
+#: pointermode.py:246
+msgid "Blank"
+msgstr "Boş"
+
+#: pointermode.py:264
+#, python-brace-format
+msgid ""
+"Dial mode for {name}. Up and down arrows change it, by {method}. M for "
+"another way, Escape to leave."
+msgstr ""
+"\"{name} için kadran modu. Yukarı ve aşağı yön tuşları {method} yöntemiyle "
+"değeri değiştirir. Farklı bir yöntem için M, çıkmak için Escape basın."
+
+#: pointermode.py:279
+#, python-brace-format
+msgid "By {method}"
+msgstr "{method} yöntemiyle"
+
+#: pointermode.py:286
+msgid "Dial mode off"
+msgstr "Kadran modu kapalı"
+
+#: pointermode.py:298
+msgid "No number shows"
+msgstr "Hiç sayı gösterilmiyor"
+
+#: pointermode.py:372
+#, python-brace-format
+msgid "{number} percent"
+msgstr "Yüzde {number}"
+
+#: settings.py:87
+msgid "Descriptions"
+msgstr "Betimlemeler"
+
+#: settings.py:90
+msgid ""
+"&Automatically describe images without a label, photos in chats and photos "
+"in image viewers (NVDA+Alt+G)"
+msgstr ""
+"Etiketsiz &görselleri, sohbetlerdeki fotoğrafları ve görsel "
+"görüntüleyicilerdeki fotoğrafları otomatik olarak betimle (NVDA+Alt+G)"
+
+#: settings.py:93
+msgid ""
+"Describe images further down the page in the bac&kground, so they are ready "
+"sooner"
+msgstr ""
+"Görselleri arka planda sayfanın daha aşağısında betimle, böylece daha çabuk "
+"hazır olurlar"
+
+#: settings.py:96
+msgid "Name buttons that have no &name, from their icon (NVDA+Alt+B)"
+msgstr "Name buttons that have no &name, from their icon (NVDA+Alt+B)"
+
+#: settings.py:99
+msgid "Use Windows &OCR to read screen text exactly"
+msgstr "Ekran metnini tam olarak okumak için Windows &OCR'yi kullanın"
+
+#: settings.py:101
+msgid "Answer in NVDA's &language"
+msgstr "NVDA'nın  di&linde yanıtla"
+
+#: settings.py:103
+msgid "Play a soft &tick while waiting for a description"
+msgstr "Açıklamayı beklerken yumuşak bir işaret &çal"
+
+#: settings.py:105
+msgid "What VisionMate &remembers about you..."
+msgstr "VisionMate'in sizin hakkınızda &hatırladıkları..."
+
+#: settings.py:107
+msgid "How VisionMate answers, and your own &instructions..."
+msgstr "VisionMate'in nasıl yanıt verdiği ve kendi &talimatlarınız..."
+
+#: settings.py:113
+msgid "Keep the o&verlay up to date as the window changes"
+msgstr "Pencere değiştikçe ka&tmanı güncel tutun"
+
+#: settings.py:116
+msgid "Status and help"
+msgstr "Durum ve yardım"
+
+#: settings.py:119
+msgid "Say \"Still working\" after:"
+msgstr "Şu kadar sonra \"Hala çalışıyor\" de:"
+
+#: settings.py:121
+msgid "5 seconds"
+msgstr "5 saniye"
+
+#: settings.py:121
+msgid "10 seconds"
+msgstr "10 saniye"
+
+#: settings.py:121
+msgid "15 seconds"
+msgstr "15 saniye"
+
+#: settings.py:121
+msgid "30 seconds"
+msgstr "30 saniye"
+
+#: settings.py:121
+msgid "Never (NVDA+Alt+P asks)"
+msgstr "Hiçbir zaman (durum bilgisi için NVDA+Alt+P bas)"
+
+#: settings.py:124
+msgid ""
+"Offer &help when a window, dialog or control tells NVDA little (NVDA+Alt+Y "
+"takes it)"
+msgstr ""
+"Bir pencere, iletişim kutusu veya denetim NVDA'ya yetersiz bilgi verdiğinde "
+"&yardım öner (NVDA+Alt+Y ile kabul edilir)"
+
+#: settings.py:127
+msgid "Game &controller:"
+msgstr "Oyun &kumandası:"
+
+#: settings.py:129
+msgid ""
+"Tell me when one is connected; View and Menu held together for controller "
+"mode"
+msgstr ""
+"Bir kumanda bağlandığında bana bildir; kumanda modu için Görünüm ve Menü "
+"düğmelerine birlikte basılı tutun"
+
+#: settings.py:130
+msgid "Listen for View and Menu, but say nothing when one is connected"
+msgstr ""
+"Görünüm ve Menü düğmelerini dinle, ancak bir kumanda bağlandığında hiçbir "
+"şey söyleme"
+
+#: settings.py:131
+msgid "Do not look for a game controller"
+msgstr "Oyun kumandası arama"
+
+#: settings.py:134
+msgid "VisionMate's voice, for descriptions and answers"
+msgstr "betimlemeler ve yanıtlar için VisionMate'in sesi"
+
+#: settings.py:136
+msgid "&Pitch change:"
+msgstr "&Perde:"
+
+#: settings.py:137
+msgid "Ra&te change:"
+msgstr "Hı&z:"
+
+#: settings.py:138
+msgid "Vol&ume change:"
+msgstr "Ses &seviyesi:"
+
+#: settings.py:140
+msgid "&Hear VisionMate's voice"
+msgstr "VisionMate'in sesini d&uyun"
+
+#: settings.py:143
+msgid "Speed and memory"
+msgstr "Hız ve bellek"
+
+#: settings.py:145
+msgid "Use the &graphics card (much faster)"
+msgstr "&Grafik kartını kullan (çok daha hızlı)"
+
+#: settings.py:148
+msgid "Get &ready when NVDA starts (fastest first description, uses memory)"
+msgstr "NVDA başladığında ha&zır ol (en hızlı ilk betimleme, belleği kullanır)"
+
+#: settings.py:150
+msgid "Make a portable &copy, for a flash drive or another computer..."
+msgstr ""
+"Bir flash sürücü veya başka bir bilgisayar için &taşınabilir bir kopya "
+"oluştur..."
+
+#: settings.py:153
+msgid "Reset to &defaults"
+msgstr "&Varsayılanlara sıfırla"
+
+#: settings.py:168
+msgid "Your own instruction, added to every description and answer you ask for"
+msgstr "İstediğiniz her betimlemeye ve yanıta eklenen kendi talimatınız"
+
+#: settings.py:169
+msgid "Quick description (press once)"
+msgstr "Kısa betimleme (bir kez bas)"
+
+#: settings.py:170
+msgid "Detailed description (press twice)"
+msgstr "Ayrıntılı betimleme (iki kez bas)"
+
+#: settings.py:171
+msgid "Automatic descriptions of images"
+msgstr "Görsellerin otomatik betimlemeleri"
+
+#: settings.py:172
+msgid "Names for buttons from their icon"
+msgstr "Düğmeleri simgelerinden adlandırır"
+
+#: settings.py:173
+msgid "Honesty, added to every description"
+msgstr "Dürüstlük, her betimlemeye eklenir"
+
+#: settings.py:188
+msgid "This is how VisionMate describes pictures."
+msgstr "VisionMate görselleri bu şekilde betimliyor."
+
+#: settings.py:203
+msgid "Settings reset to defaults. Press OK to keep them."
+msgstr "Ayarlar varsayılanlara sıfırlandı. kaydetmek için Tamam'a basın."
