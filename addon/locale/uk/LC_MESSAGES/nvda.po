@@ -1,0 +1,1829 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-11-25 16:54+0200\n"
+"PO-Revision-Date: 2026-12-03 11:47+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+"X-Poedit-Basepath: ../../../globalPlugins\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: visionMate/__init__.py:25 visionMate/dialogs.py:58 visionMate/settings.py:37
+msgid "VisionMate"
+msgstr "VisionMate"
+
+#: visionMate/__init__.py:247
+msgid "VisionMate cannot find its vision data download. Please reinstall the add-on."
+msgstr "VisionMate не може знайти файл із даними для розпізнавання зображень. Будь ласка, перевстановіть цей додаток."
+
+#: visionMate/__init__.py:290
+msgid "describing a picture"
+msgstr "опис зображення"
+
+#: visionMate/__init__.py:354 visionMate/autoimages.py:116 visionMate/photos.py:84 visionMate/photos.py:249 visionMate/photos.py:304
+msgid "Image: "
+msgstr "Зображення: "
+
+#: visionMate/__init__.py:358
+msgid "Read all &text"
+msgstr "Читати весь &текст"
+
+#: visionMate/__init__.py:393
+msgid "VisionMate restarted"
+msgstr "VisionMate перезапущено"
+
+#: visionMate/__init__.py:399
+#, python-brace-format
+msgid "Could not describe the image: {error}"
+msgstr "Не вдалося описати зображення: {error}"
+
+#: visionMate/__init__.py:415
+msgid "No description was produced."
+msgstr "Не вдалося створити опис."
+
+#: visionMate/__init__.py:435
+msgid "Windows OCR is not available."
+msgstr "Функція OCR у Windows недоступна."
+
+#: visionMate/__init__.py:438
+msgid "No text found."
+msgstr "Текст не знайдено."
+
+#: visionMate/__init__.py:442
+msgid "Text in the image:"
+msgstr "Текст на зображенні:"
+
+#: visionMate/__init__.py:456
+msgid "Please wait until the description is finished."
+msgstr "Зачекайте, поки опис буде готовий."
+
+#: visionMate/__init__.py:462
+msgid "answering your question"
+msgstr "підготовка відповіді на ваше запитання"
+
+#: visionMate/__init__.py:472
+msgid "I can only answer questions about this image."
+msgstr "Я можу відповісти лише на запитання щодо цього зображення."
+
+#: visionMate/__init__.py:562
+#, python-brace-format
+msgid "Could not answer the question: {error}"
+msgstr "Не вдалося відповісти на запитання: {error}"
+
+#: visionMate/__init__.py:582
+msgid "Turns automatic descriptions of images without a label on or off."
+msgstr "Вмикає або вимикає автоматичні описи зображень без підпису."
+
+#: visionMate/__init__.py:592
+msgid "Automatic image descriptions on"
+msgstr "Автоматичні описи зображень увімкнено"
+
+#: visionMate/__init__.py:594
+msgid "Automatic image descriptions off"
+msgstr "Автоматичні описи зображень вимкнено"
+
+#: visionMate/__init__.py:601
+msgid "Turns naming of buttons that have no name, from their icon, on or off."
+msgstr "Вмикає або вимикає визначення назв кнопок без назви за їхніми піктограмами."
+
+#: visionMate/__init__.py:611
+msgid "Button names on"
+msgstr "Назви кнопок увімкнено"
+
+#: visionMate/__init__.py:613
+msgid "Button names off"
+msgstr "Назви кнопок вимкнено"
+
+#: visionMate/__init__.py:618
+msgid "Gives your own name to the current button, or to the current item in the overlay."
+msgstr "Призначає власну назву поточній кнопці або елементу в накладному вікні."
+
+#: visionMate/__init__.py:638
+msgid "No item here to name."
+msgstr "Тут немає елементів, які можна було б назвати."
+
+#: visionMate/__init__.py:654
+msgid "Only buttons and items in the overlay can be named."
+msgstr "Назви можна призначати лише кнопкам та елементам у накладному вікні."
+
+#: visionMate/__init__.py:666
+msgid "Opens the overlay: the current window as a list of its texts and icons. Enter clicks an item in the real window, Escape closes."
+msgstr "Відкриває накладне вікно зі списком текстових елементів і піктограм поточного вікна. Enter клацає елемент у справжньому вікні, Escape закриває накладне вікно."
+
+#: visionMate/__init__.py:677
+msgid "Finds something in the current window, like the Save button: says roughly where it is and offers to click it or move the mouse there"
+msgstr "Знаходить елемент у поточному вікні, наприклад кнопку «Зберегти», повідомляє приблизне місце його розташування та пропонує клацнути його або перемістити туди вказівник миші"
+
+#: visionMate/__init__.py:704
+msgid "Could not take a picture of the screen."
+msgstr "Не вдалося зробити знімок екрана."
+
+#: visionMate/__init__.py:709
+msgid "Describes the current element. Press twice for a detailed description in a window."
+msgstr "Описує поточний елемент. Натисніть двічі, щоб отримати детальний опис у вікні."
+
+#: visionMate/__init__.py:730 visionMate/assist.py:226
+msgid "This element has no location on screen."
+msgstr "Цей елемент не має розташування на екрані."
+
+#: visionMate/__init__.py:746
+msgid "describing the element"
+msgstr "опис елемента"
+
+#: visionMate/__init__.py:776
+msgid "Describes the current window. Press twice for a detailed description in a window."
+msgstr "Описує поточне вікно. Натисніть двічі, щоб отримати детальний опис у вікні."
+
+#: visionMate/__init__.py:785
+msgid "describing the window"
+msgstr "опис вікна"
+
+#: visionMate/__init__.py:789
+msgid "Describes the whole screen. Press twice for a detailed description in a window."
+msgstr "Описує весь екран. Натисніть двічі, щоб отримати детальний опис у вікні."
+
+#: visionMate/__init__.py:796
+msgid "describing the screen"
+msgstr "опис екрана"
+
+#: visionMate/__init__.py:801
+msgid "Describes the image or image file on the clipboard. Press twice for a detailed description in a window."
+msgstr "Описує зображення або файл зображення в буфері обміну. Натисніть двічі, щоб отримати детальний опис у вікні."
+
+#: visionMate/__init__.py:828
+msgid "No image or image file on the clipboard."
+msgstr "У буфері обміну немає зображення або файлу зображення."
+
+#: visionMate/__init__.py:831
+msgid "describing the clipboard"
+msgstr "опис буфера обміну"
+
+#: visionMate/__init__.py:837
+msgid "Stops a description or an answer that is still coming, or a held mouse button"
+msgstr "Зупиняє створення опису чи відповіді або відпускає утримувану кнопку миші"
+
+#: visionMate/__init__.py:845
+msgid "Says how far VisionMate is with a description or an answer"
+msgstr "Повідомляє про перебіг створення опису чи відповіді VisionMate"
+
+#: visionMate/__init__.py:854
+msgid "Takes the help VisionMate offers where a window, dialog or control tells NVDA little. Press twice for no more offers in this program, or to have them back"
+msgstr "Дає змогу скористатися допомогою VisionMate, коли вікно, діалог або елемент керування надає NVDA мало інформації. Натисніть двічі, щоб вимкнути або знову увімкнути пропозиції допомоги в цій програмі"
+
+#: visionMate/__init__.py:865
+msgid "Pointer mode: the arrow keys move the mouse pointer, Enter clicks, Space holds the button for dragging, A opens more actions, G switches to the game mouse, Escape leaves"
+msgstr "Режим вказівника: стрілки переміщують вказівник миші, Enter — клацання, пробіл — утримання кнопки для перетягування, A — додаткові дії, G — режим ігрової миші, Escape — вихід"
+
+#: visionMate/__init__.py:875
+msgid "Controller mode: a connected game controller works the mouse pointer in any window"
+msgstr "Режим контролера: підключений ігровий контролер керує вказівником миші в будь-якому вікні"
+
+#: visionMate/__init__.py:884
+msgid "Describes the newest picture in a chat, leaving out emoji and the little pictures next to names. Press twice for a detailed description in a window."
+msgstr "Описує останнє зображення в чаті, не враховуючи емодзі та маленькі зображення поруч з іменами. Натисніть двічі, щоб отримати детальний опис у вікні."
+
+#: visionMate/actions.py:28
+msgid "Tap"
+msgstr "Дотик"
+
+#: visionMate/actions.py:28
+msgid "Double tap"
+msgstr "Подвійний дотик"
+
+#: visionMate/actions.py:28
+msgid "Long press"
+msgstr "Натискання з утриманням"
+
+#: visionMate/actions.py:29
+msgid "Swipe left"
+msgstr "Провести ліворуч"
+
+#: visionMate/actions.py:29
+msgid "Swipe right"
+msgstr "Провести праворуч"
+
+#: visionMate/actions.py:29
+msgid "Swipe up"
+msgstr "Провести вгору"
+
+#: visionMate/actions.py:30
+msgid "Swipe down"
+msgstr "Провести вниз"
+
+#: visionMate/actions.py:30
+msgid "Swipe left with two fingers"
+msgstr "Провести ліворуч двома пальцями"
+
+#: visionMate/actions.py:31
+msgid "Swipe right with two fingers"
+msgstr "Провести праворуч двома пальцями"
+
+#: visionMate/actions.py:31
+msgid "Swipe up with two fingers"
+msgstr "Провести вгору двома пальцями"
+
+#: visionMate/actions.py:32
+msgid "Swipe down with two fingers"
+msgstr "Провести вниз двома пальцями"
+
+#: visionMate/actions.py:32
+msgid "Swipe left with three fingers"
+msgstr "Провести ліворуч трьома пальцями"
+
+#: visionMate/actions.py:33
+msgid "Swipe right with three fingers"
+msgstr "Провести праворуч трьома пальцями"
+
+#: visionMate/actions.py:33
+msgid "Swipe up with three fingers"
+msgstr "Провести вгору трьома пальцями"
+
+#: visionMate/actions.py:34
+msgid "Swipe down with three fingers"
+msgstr "Провести вниз трьома пальцями"
+
+#: visionMate/actions.py:34
+msgid "Pinch (zoom out)"
+msgstr "Зведення двох пальців (зменшення масштабу)"
+
+#: visionMate/actions.py:35
+msgid "Spread two fingers (zoom in)"
+msgstr "Розведення двох пальців (збільшення масштабу)"
+
+#: visionMate/actions.py:35
+msgid "Turn two fingers to the right"
+msgstr "Поворот двома пальцями праворуч"
+
+#: visionMate/actions.py:36
+msgid "Turn two fingers to the left"
+msgstr "Поворот двома пальцями ліворуч"
+
+#: visionMate/actions.py:36
+msgid "Pen, light press"
+msgstr "Стилус, легке натискання"
+
+#: visionMate/actions.py:37
+msgid "Pen, medium press"
+msgstr "Стилус, середня сила натискання"
+
+#: visionMate/actions.py:37
+msgid "Pen, hard press"
+msgstr "Стилус, сильне натискання"
+
+#: visionMate/actions.py:89
+msgid "Click"
+msgstr "Клацання"
+
+#: visionMate/actions.py:90
+msgid "Double-click"
+msgstr "Подвійне клацання"
+
+#: visionMate/actions.py:91
+msgid "Right-click"
+msgstr "Клацання правою кнопкою миші"
+
+#: visionMate/actions.py:92
+msgid "Hover, and say what appears"
+msgstr "Навести вказівник і озвучити те, що з’явиться"
+
+#: visionMate/actions.py:93
+msgid "Move the mouse here"
+msgstr "Перемістити сюди вказівник миші"
+
+#: visionMate/actions.py:96
+msgid "Start a drag here, then choose Drop on another item"
+msgstr "Почати перетягування тут, потім вибрати «Відпустити» на іншому елементі"
+
+#: visionMate/actions.py:99
+#, python-brace-format
+msgid "Drop here what is being dragged ({name})"
+msgstr "Відпустити тут те, що перетягується ({name})"
+
+#: visionMate/actions.py:101
+msgid "Cancel the drag"
+msgstr "Скасувати перетягування"
+
+#: visionMate/actions.py:103
+msgid "Drag it a little or a lot, in a direction..."
+msgstr "Перетягнути трохи або значно у вибраному напрямку..."
+
+#: visionMate/actions.py:104
+msgid "Press and hold..."
+msgstr "Натиснути і утримувати..."
+
+#: visionMate/actions.py:105
+msgid "Set it to a number (a knob, dial or slider)..."
+msgstr "Встановити числове значення (поворотний регулятор або повзунок)..."
+
+#: visionMate/actions.py:106
+msgid "Work it with the arrow keys (a knob, dial or slider)"
+msgstr "Керувати стрілками (поворотний регулятор або повзунок)"
+
+#: visionMate/actions.py:110
+msgid "Write on the line next to this label (a scanned form)..."
+msgstr "Ввести текст у рядок поруч із цим написом (відсканована форма)..."
+
+#: visionMate/actions.py:113
+msgid "Touch or pen gesture here..."
+msgstr "Виконати тут сенсорний жест або жест стилусом..."
+
+#: visionMate/actions.py:114
+msgid "Pointer mode from here"
+msgstr "Увімкнути режим вказівника звідси"
+
+#: visionMate/actions.py:119
+msgid "VisionMate actions"
+msgstr "Дії VisionMate"
+
+#: visionMate/actions.py:119
+#, python-brace-format
+msgid "What to do with {name}?"
+msgstr "Що робити з {name}?"
+
+#: visionMate/actions.py:131
+msgid "the place under the pointer"
+msgstr "місце під вказівником"
+
+#: visionMate/actions.py:149 visionMate/overlayglue.py:272
+#, python-brace-format
+msgid "Mouse moved to {name}"
+msgstr "Вказівник миші переміщено до {name}"
+
+#: visionMate/actions.py:177 visionMate/overlayglue.py:211
+msgid "Could not read this window."
+msgstr "Не вдалося прочитати це вікно."
+
+#: visionMate/actions.py:185
+#, python-brace-format
+msgid "Appeared: {text}"
+msgstr "З’явилося: {text}"
+
+#: visionMate/actions.py:188
+msgid "Nothing appeared"
+msgstr "Нічого не з’явилося"
+
+#: visionMate/actions.py:197
+#, python-brace-format
+msgid "Dragging {name}. Open the actions on another item and choose Drop."
+msgstr "Перетягування {name}. Відкрийте дії для іншого елемента та виберіть «Відпустити»."
+
+#: visionMate/actions.py:202
+msgid "Drag cancelled"
+msgstr "Перетягування скасовано"
+
+#: visionMate/actions.py:212
+#, python-brace-format
+msgid "Dragged {what} onto {name}"
+msgstr "Перетягнуто {what} на {name}"
+
+#: visionMate/actions.py:218
+msgid "Right a little"
+msgstr "Трохи праворуч"
+
+#: visionMate/actions.py:218
+msgid "Right a lot"
+msgstr "Значно праворуч"
+
+#: visionMate/actions.py:219
+msgid "Left a little"
+msgstr "Трохи ліворуч"
+
+#: visionMate/actions.py:219
+msgid "Left a lot"
+msgstr "Значно ліворуч"
+
+#: visionMate/actions.py:220
+msgid "Up a little"
+msgstr "Трохи вгору"
+
+#: visionMate/actions.py:220
+msgid "Up a lot"
+msgstr "Значно вгору"
+
+#: visionMate/actions.py:221
+msgid "Down a little"
+msgstr "Трохи вниз"
+
+#: visionMate/actions.py:221
+msgid "Down a lot"
+msgstr "Значно вниз"
+
+#: visionMate/actions.py:224
+msgid "VisionMate drag"
+msgstr "VisionMate: перетягування"
+
+#: visionMate/actions.py:224
+#, python-brace-format
+msgid "Drag {name}:"
+msgstr "Перетягнути {name}:"
+
+#: visionMate/actions.py:235
+#, python-brace-format
+msgid "Dragged {name}: {how}"
+msgstr "Перетягнуто {name}: {how}"
+
+#: visionMate/actions.py:241
+msgid "For 3 seconds"
+msgstr "Протягом 3 секунд"
+
+#: visionMate/actions.py:241
+msgid "For 5 seconds"
+msgstr "Протягом 5 секунд"
+
+#: visionMate/actions.py:241
+msgid "For 10 seconds"
+msgstr "Протягом 10 секунд"
+
+#: visionMate/actions.py:241
+msgid "For 15 seconds"
+msgstr "Протягом 15 секунд"
+
+#: visionMate/actions.py:243
+msgid "VisionMate press and hold"
+msgstr "VisionMate: натискання з утриманням"
+
+#: visionMate/actions.py:243
+#, python-brace-format
+msgid "Press and hold {name}:"
+msgstr "Натиснути й утримувати {name}:"
+
+#: visionMate/actions.py:256
+msgid "Holding. NVDA+Alt+X lets go."
+msgstr "Кнопка утримується. NVDA+Alt+X відпускає її."
+
+#: visionMate/actions.py:266 visionMate/pointermode.py:158
+msgid "Let go"
+msgstr "Відпустити"
+
+#: visionMate/actions.py:281
+msgid "VisionMate set to a number"
+msgstr "VisionMate: встановлення числового значення"
+
+#: visionMate/actions.py:281
+#, python-brace-format
+msgid "Set {name} to which number? For example: 35"
+msgstr "Яке числове значення встановити для {name}? Наприклад: 35"
+
+#: visionMate/actions.py:287
+msgid "That is not a number."
+msgstr "Це не число."
+
+#: visionMate/actions.py:315
+#, python-brace-format
+msgid "{name} set to {value}"
+msgstr "{name}: встановлено значення {value}"
+
+#: visionMate/actions.py:321
+#, python-brace-format
+msgid "No number shows next to {name}, so it was left as it is. Try Work it with the arrow keys."
+msgstr "Поруч із {name} не показано числового значення, тому його не змінено. Спробуйте керування стрілками."
+
+#: visionMate/actions.py:354
+#, python-brace-format
+msgid "{name} is now {value}"
+msgstr "{name} тепер має значення {value}"
+
+#: visionMate/actions.py:358
+#, python-brace-format
+msgid "{name} did not move. It shows {value}."
+msgstr "{name}: положення не змінилося. Показано {value}."
+
+#: visionMate/actions.py:361
+#, python-brace-format
+msgid "Stopped. {name} shows {value}."
+msgstr "Зупинено. {name} показує {value}."
+
+#: visionMate/actions.py:386
+#, python-brace-format
+msgid "No line or box to write on was found next to {name}."
+msgstr "Поруч із {name} не знайдено рядка чи поля для введення тексту."
+
+#: visionMate/actions.py:396
+msgid "to the right of"
+msgstr "праворуч від"
+
+#: visionMate/actions.py:396
+msgid "under"
+msgstr "під"
+
+#: visionMate/actions.py:396
+msgid "above"
+msgstr "вище"
+
+#: visionMate/actions.py:399
+msgid "VisionMate write on the form"
+msgstr "VisionMate: заповнення форми"
+
+#: visionMate/actions.py:400
+#, python-brace-format
+msgid "A line is {place} {name}. What should be typed there?"
+msgstr "Рядок розташований {place} {name}. Що туди ввести?"
+
+#: visionMate/actions.py:422
+msgid "Typed, and it shows on the page."
+msgstr "Текст введено й показано на сторінці."
+
+#: visionMate/actions.py:425
+msgid "Typed, but VisionMate cannot see it on the page. The program may need its typing tool first."
+msgstr "Текст введено, але VisionMate не знаходить його на сторінці. Можливо, спочатку потрібно увімкнути інструмент введення тексту в програмі."
+
+#: visionMate/actions.py:436
+msgid "VisionMate touch and pen"
+msgstr "VisionMate: сенсорні жести та жести стилусом"
+
+#: visionMate/actions.py:436
+msgid "Which gesture, at the pointer's place?"
+msgstr "Який жест виконати в місці розташування вказівника?"
+
+#: visionMate/actions.py:451
+msgid "Windows on this computer does not allow a pen to be simulated. It needs Windows 10 version 1809 or later."
+msgstr "Windows на цьому комп’ютері не підтримує імітацію стилуса. Потрібна Windows 10 версії 1809 або новіша."
+
+#: visionMate/actions.py:455
+msgid "Windows did not allow the touch."
+msgstr "Windows не дозволила виконати сенсорний жест."
+
+#: visionMate/actions.py:458
+#, python-brace-format
+msgid "Done: {gesture}"
+msgstr "Готово: {gesture}"
+
+#: visionMate/assist.py:56
+msgid "VisionMate is not working on anything."
+msgstr "VisionMate зараз не виконує жодного завдання."
+
+#: visionMate/assist.py:60
+msgid "getting ready"
+msgstr "підготовка до роботи"
+
+#: visionMate/assist.py:60 visionMate/assist.py:62
+msgid "looking at the picture"
+msgstr "аналіз зображення"
+
+#: visionMate/assist.py:61
+msgid "reading the text with OCR"
+msgstr "читання тексту за допомогою OCR"
+
+#: visionMate/assist.py:63
+msgid "the answer is coming"
+msgstr "формування відповіді"
+
+#: visionMate/assist.py:67
+#, python-brace-format
+msgid "{what}, {seconds} seconds so far: {stage}."
+msgstr "{what}, минуло секунд: {seconds}. {stage}."
+
+#: visionMate/assist.py:87
+msgid "Stopped"
+msgstr "Зупинено"
+
+#: visionMate/assist.py:89
+msgid "Nothing to stop"
+msgstr "Немає чого зупиняти"
+
+#: visionMate/assist.py:131
+msgid "This window tells NVDA little. NVDA+Alt+Y shows it as a list, on its most useful item."
+msgstr "Це вікно надає NVDA мало інформації. NVDA+Alt+Y показує його як список і переміщує до найкориснішого елемента."
+
+#: visionMate/assist.py:132
+msgid "Nothing has the focus in this dialog. NVDA+Alt+Y puts you on its most useful item."
+msgstr "У цьому діалозі жоден елемент не має фокуса. NVDA+Alt+Y переміщує до найкориснішого елемента."
+
+#: visionMate/assist.py:133
+msgid "This has no name. NVDA+Alt+Y names it from its picture."
+msgstr "Цей елемент не має назви. NVDA+Alt+Y визначає його назву за зображенням."
+
+#: visionMate/assist.py:171
+#, python-brace-format
+msgid "Help offers back on in {app}"
+msgstr "Пропозиції допомоги в {app} знову увімкнено"
+
+#: visionMate/assist.py:175
+#, python-brace-format
+msgid "No more help offers in {app}. Press NVDA+Alt+Y twice there to have them back."
+msgstr "Пропозиції допомоги в {app} вимкнено. Щоб знову їх увімкнути, натисніть NVDA+Alt+Y двічі в цій програмі."
+
+#: visionMate/assist.py:216
+msgid "No picture found in this window."
+msgstr "У цьому вікні зображення не знайдено."
+
+#: visionMate/assist.py:219 visionMate/assist.py:231
+msgid "describing the newest picture"
+msgstr "опис останнього зображення"
+
+#: visionMate/assist.py:246
+#, python-brace-format
+msgid "I will remember: {fact}"
+msgstr "Я пам’ятатиму: {fact}"
+
+#: visionMate/assist.py:250
+#, python-brace-format
+msgid "I remember: {items}"
+msgstr "Я пам’ятаю: {items}"
+
+#: visionMate/assist.py:252
+msgid "I do not remember anything about you yet."
+msgstr "Я ще нічого про вас не пам’ятаю."
+
+#: visionMate/assist.py:256
+msgid "I forgot everything you asked me to remember."
+msgstr "Я забув усе, що ви просили запам’ятати."
+
+#: visionMate/assist.py:260
+#, python-brace-format
+msgid "Forgotten: {items}"
+msgstr "Забуто: {items}"
+
+#: visionMate/assist.py:262
+msgid "I do not remember anything like that."
+msgstr "Я нічого подібного не пам’ятаю."
+
+#: visionMate/assist.py:278
+msgid "The vision data is not installed yet, so there is nothing to copy."
+msgstr "Дані для розпізнавання зображень ще не встановлено, тому копіювати нічого."
+
+#: visionMate/background.py:139
+msgid "Still working"
+msgstr "Ще працюю"
+
+#: visionMate/colours.py:37
+msgid "black"
+msgstr "чорний"
+
+#: visionMate/colours.py:37
+msgid "dark grey"
+msgstr "темно-сірий"
+
+#: visionMate/colours.py:37
+msgid "grey"
+msgstr "сірий"
+
+#: visionMate/colours.py:37
+msgid "light grey"
+msgstr "світло-сірий"
+
+#: visionMate/colours.py:38
+msgid "white"
+msgstr "білий"
+
+#: visionMate/colours.py:38
+msgid "dark red"
+msgstr "темно-червоний"
+
+#: visionMate/colours.py:38
+msgid "red"
+msgstr "червоний"
+
+#: visionMate/colours.py:38
+msgid "pink"
+msgstr "рожевий"
+
+#: visionMate/colours.py:38
+msgid "hot pink"
+msgstr "яскраво-рожевий"
+
+#: visionMate/colours.py:39
+msgid "orange"
+msgstr "помаранчевий"
+
+#: visionMate/colours.py:39
+msgid "brown"
+msgstr "коричневий"
+
+#: visionMate/colours.py:39
+msgid "beige"
+msgstr "бежевий"
+
+#: visionMate/colours.py:39
+msgid "tan"
+msgstr "жовто-коричневий"
+
+#: visionMate/colours.py:39
+msgid "yellow"
+msgstr "жовтий"
+
+#: visionMate/colours.py:40
+msgid "gold"
+msgstr "золотий"
+
+#: visionMate/colours.py:40
+msgid "olive"
+msgstr "оливковий"
+
+#: visionMate/colours.py:40
+msgid "light green"
+msgstr "світло-зелений"
+
+#: visionMate/colours.py:40
+msgid "green"
+msgstr "зелений"
+
+#: visionMate/colours.py:41
+msgid "dark green"
+msgstr "темно-зелений"
+
+#: visionMate/colours.py:41
+msgid "teal"
+msgstr "темно-бірюзовий"
+
+#: visionMate/colours.py:41
+msgid "turquoise"
+msgstr "бірюзовий"
+
+#: visionMate/colours.py:41
+msgid "light blue"
+msgstr "світло-блакитний"
+
+#: visionMate/colours.py:42
+msgid "sky blue"
+msgstr "небесно-блакитний"
+
+#: visionMate/colours.py:42
+msgid "blue"
+msgstr "синій"
+
+#: visionMate/colours.py:42
+msgid "navy blue"
+msgstr "темно-синій"
+
+#: visionMate/colours.py:42
+msgid "purple"
+msgstr "фіолетовий"
+
+#: visionMate/colours.py:43
+msgid "lavender"
+msgstr "лавандовий"
+
+#: visionMate/colours.py:43
+msgid "magenta"
+msgstr "пурпуровий"
+
+#: visionMate/colours.py:43
+msgid "maroon"
+msgstr "темно-бордовий"
+
+#: visionMate/colours.py:43
+msgid "cream"
+msgstr "кремовий"
+
+#: visionMate/colours.py:98
+#, python-brace-format
+msgid "{colour} {percent} percent"
+msgstr "{colour}: {percent}%"
+
+#: visionMate/colours.py:100
+#, python-brace-format
+msgid "Measured colours: {colours}."
+msgstr "Кольори, визначені за пікселями: {colours}."
+
+#: visionMate/common.py:430
+msgid "The screen curtain is on and VisionMate cannot see this. Please turn the screen curtain off with NVDA+Control+Escape and try again."
+msgstr "Увімкнено екранну завісу, і VisionMate не може розпізнати зображення. Будь ласка, вимкніть екранну завісу за допомогою комбінації клавіш NVDA+Control+Escape і спробуйте ще раз."
+
+#: visionMate/controller.py:42
+msgid "No game controller is connected."
+msgstr "Ігровий контролер не підключено."
+
+#: visionMate/controller.py:53
+msgid "Controller mode. Left stick moves the pointer, A clicks, B right-clicks, Y says what is there. View and Menu together to leave."
+msgstr "Режим контролера. Лівий стік переміщує вказівник, A — клацання, B — клацання правою кнопкою миші, Y — озвучення того, що під вказівником. Для виходу утримуйте View і Menu одночасно."
+
+#: visionMate/controller.py:56
+msgid "Controller mode off"
+msgstr "Режим контролера вимкнено"
+
+#: visionMate/controller.py:83
+msgid "Game controller disconnected"
+msgstr "Ігровий контролер від’єднано"
+
+#: visionMate/controller.py:91
+msgid "Game controller connected. Hold View and Menu together for controller mode."
+msgstr "Ігровий контролер підключено. Утримуйте View і Menu одночасно, щоб увімкнути режим контролера."
+
+#: visionMate/dialogs.py:25
+msgid ""
+"How to use VisionMate:\n"
+"NVDA+Alt+A: describe the current element.\n"
+"NVDA+Alt+W: describe the current window.\n"
+"NVDA+Alt+F: describe the whole screen.\n"
+"NVDA+Alt+D: describe the image or image file on the clipboard.\n"
+"Press a command once to hear a quick description. Press it twice quickly to get a detailed description in a window you can read, copy, save and close, and where you can ask questions about the image.\n"
+"NVDA+Alt+O: open the overlay, which makes a window NVDA cannot read into a list of its texts and icons. Press Enter on an item to click it, and Escape to close. Control+Alt+arrows move in tables.\n"
+"NVDA+Alt+E: find something in the current window, like the Save button, and click it.\n"
+"NVDA+Alt+G: turn automatic descriptions on or off. When on, images that have no label are described as you read web pages and documents.\n"
+"NVDA+Alt+B: turn button names on or off. When on, buttons that have no name are named from their icon.\n"
+"NVDA+Alt+N: give your own name to the current button, or to the current item in the overlay.\n"
+"NVDA+Alt+P: hear how far a description is. NVDA+Alt+X: stop it.\n"
+"NVDA+Alt+U: pointer mode, to work the mouse with the arrow keys. NVDA+Alt+Q: controller mode.\n"
+"NVDA+Alt+Y: take the help VisionMate offers where a window tells NVDA little.\n"
+"Press Control to stop speaking.\n"
+"VisionMate uses AI, and AI can make mistakes, so please double-check anything important.\n"
+"Everything runs on your computer. Images are never sent to the internet."
+msgstr ""
+"Як користуватися VisionMate:\n"
+"NVDA+Alt+A: опис поточного елемента.\n"
+"NVDA+Alt+W: опис поточного вікна.\n"
+"NVDA+Alt+F: опис усього екрана.\n"
+"NVDA+Alt+D: опис зображення або файлу зображення в буфері обміну.\n"
+"Натисніть комбінацію клавіш один раз, щоб почути короткий опис. Натисніть її двічі поспіль, щоб отримати детальний опис у вікні, де можна прочитати, скопіювати й зберегти опис, поставити запитання щодо зображення та закрити вікно.\n"
+"NVDA+Alt+O: відкрити накладне вікно, яке показує текстові елементи й піктограми недоступного для NVDA вікна у вигляді списку. Натисніть Enter на елементі, щоб клацнути його, або Escape, щоб закрити накладне вікно. Control+Alt+стрілки — переміщення в таблицях.\n"
+"NVDA+Alt+E: знайти елемент у поточному вікні, наприклад кнопку «Зберегти», і клацнути його.\n"
+"NVDA+Alt+G: увімкнути або вимкнути автоматичні описи. Коли функцію увімкнено, зображення без підписів описуються під час читання вебсторінок і документів.\n"
+"NVDA+Alt+B: увімкнути або вимкнути визначення назв кнопок. Коли функцію увімкнено, назви кнопок без назви визначаються за їхніми піктограмами.\n"
+"NVDA+Alt+N: призначити власну назву поточній кнопці або елементу в накладному вікні.\n"
+"NVDA+Alt+P: дізнатися про перебіг створення опису. NVDA+Alt+X: зупинити його.\n"
+"NVDA+Alt+U: режим вказівника для керування мишею за допомогою стрілок. NVDA+Alt+Q: режим контролера.\n"
+"NVDA+Alt+Y: скористатися допомогою VisionMate, коли вікно надає NVDA мало інформації.\n"
+"Натисніть Control, щоб зупинити мовлення.\n"
+"VisionMate використовує штучний інтелект, який може помилятися, тому перевіряйте все важливе.\n"
+"Усе працює на вашому комп’ютері. Зображення ніколи не надсилаються в інтернет."
+
+#: visionMate/dialogs.py:72
+#, python-brace-format
+msgid "A new version of the VisionMate vision data is available ({size} MB). Press Enter to download it now."
+msgstr "Доступна нова версія даних для розпізнавання зображень VisionMate ({size} МБ). Натисніть Enter, щоб завантажити її зараз."
+
+#: visionMate/dialogs.py:78
+#, python-brace-format
+msgid ""
+"Welcome to VisionMate. VisionMate describes images, screens and on-screen elements fully offline, on your own computer.\n"
+"\n"
+"To work, VisionMate needs its vision data ({size} MB). It is downloaded only once. Press Enter to download it now."
+msgstr ""
+"Ласкаво просимо до VisionMate. VisionMate описує зображення, екрани та елементи на екрані повністю автономно, на вашому комп’ютері.\n"
+"\n"
+"Для роботи VisionMate потрібні дані для розпізнавання зображень ({size} МБ). Вони завантажуються лише один раз. Натисніть Enter, щоб завантажити їх зараз."
+
+#: visionMate/dialogs.py:92
+#, python-brace-format
+msgid "A portable copy of the vision data is on drive {drive}. Choose From a portable copy to copy it from there instead of downloading."
+msgstr "На диску {drive} є переносна копія даних для розпізнавання зображень. Виберіть «З переносної копії», щоб скопіювати їх звідти замість завантаження."
+
+#: visionMate/dialogs.py:104
+#, python-brace-format
+msgid "&Download ({size} MB)"
+msgstr "&Завантажити ({size} МБ)"
+
+#: visionMate/dialogs.py:106
+msgid "&Later"
+msgstr "&Пізніше"
+
+#: visionMate/dialogs.py:111
+msgid "From a &portable copy..."
+msgstr "З &переносної копії..."
+
+#: visionMate/dialogs.py:153 visionMate/dialogs.py:180
+msgid "&Cancel"
+msgstr "&Скасувати"
+
+#: visionMate/dialogs.py:157
+msgid "Starting download."
+msgstr "Початок завантаження."
+
+#: visionMate/dialogs.py:159
+msgid "Downloading the VisionMate vision data. Press Space to hear the progress."
+msgstr "Завантаження даних для розпізнавання зображень VisionMate. Натисніть пробіл, щоб дізнатися про перебіг завантаження."
+
+#: visionMate/dialogs.py:171
+msgid "Choose the folder VisionMate portable, or its vision data folder"
+msgstr "Виберіть папку VisionMate portable або її папку з даними для розпізнавання зображень"
+
+#: visionMate/dialogs.py:184
+msgid "Copying the vision data."
+msgstr "Копіювання даних для розпізнавання зображень."
+
+#: visionMate/dialogs.py:185
+msgid "Copying the vision data from the portable copy. Press Space to hear the progress."
+msgstr "Копіювання даних для розпізнавання зображень із переносної копії. Натисніть пробіл, щоб дізнатися про перебіг копіювання."
+
+#: visionMate/dialogs.py:192 visionMate/moredialogs.py:222
+#, python-brace-format
+msgid "Copying, {pct} percent."
+msgstr "Копіювання: {pct}%."
+
+#: visionMate/dialogs.py:210 visionMate/dialogs.py:261 visionMate/dialogs.py:273 visionMate/moredialogs.py:50
+msgid "&Close"
+msgstr "&Закрити"
+
+#: visionMate/dialogs.py:212
+msgid "The vision data was copied. VisionMate is ready to use."
+msgstr "Дані для розпізнавання зображень скопійовано. VisionMate готовий до використання."
+
+#: visionMate/dialogs.py:223
+#, python-brace-format
+msgid "Downloading, {pct} percent, {done} of {total} MB."
+msgstr "Завантаження: {pct}%, {done} з {total} МБ."
+
+#: visionMate/dialogs.py:230
+#, python-brace-format
+msgid "Preparing the data, {pct} percent."
+msgstr "Підготовка даних: {pct}%."
+
+#: visionMate/dialogs.py:235
+#, python-brace-format
+msgid "The connection dropped. Trying again in {seconds} seconds."
+msgstr "З’єднання перервано. До повторної спроби секунд: {seconds}."
+
+#: visionMate/dialogs.py:263
+msgid "Download complete. VisionMate is ready to use."
+msgstr "Завантаження завершено. VisionMate готовий до використання."
+
+#: visionMate/dialogs.py:271
+msgid "&Try again"
+msgstr "&Спробувати ще раз"
+
+#: visionMate/dialogs.py:277
+msgid ""
+"The download did not finish because Windows could not confirm the secure connection to the download server.\n"
+"\n"
+"This usually happens when the PC's date and time are wrong, when Windows Update hasn't run for a while, or when antivirus or a company network checks secure connections. Fix the date and time or run Windows Update, then press Enter to try again. The download continues from where it stopped."
+msgstr ""
+"Завантаження не завершилося, оскільки Windows не змогла підтвердити безпечне з’єднання з сервером завантаження.\n"
+"\n"
+"Зазвичай це трапляється, коли дата та час на комп’ютері вказані неправильно, коли служба Оновлення Windows тривалий час не запускалася або коли антивірус чи корпоративна мережа перевіряють безпеку з’єднань. Виправте дату та час або запустіть службу Оновлення Windows, а потім натисніть клавішу Enter, щоб "
+"спробувати ще раз. Завантаження продовжиться з того місця, де воно зупинилося."
+
+#: visionMate/dialogs.py:287
+#, python-brace-format
+msgid ""
+"The download did not finish: {error}\n"
+"\n"
+"Check your internet connection and press Enter to try again. The download continues from where it stopped."
+msgstr ""
+"Завантаження не завершено: {error}\n"
+"\n"
+"Перевірте підключення до Інтернету та натисніть клавішу Enter, щоб спробувати ще раз. Завантаження продовжиться з того місця, де воно зупинилося."
+
+#: visionMate/dialogs.py:298
+#, python-brace-format
+msgid ""
+"There is not enough free space on drive {drive}. VisionMate needs about {needed} MB free, and there is {free} MB free.\n"
+"\n"
+"Free some space, then press Enter to try again."
+msgstr ""
+"На диску {drive} недостатньо вільного місця. VisionMate потрібно приблизно {needed} МБ вільного місця, а вільного місця є {free} МБ.\n"
+"\n"
+"Звільніть трохи місця, а потім натисніть Enter, щоб спробувати ще раз."
+
+#: visionMate/dialogs.py:309
+msgid "Download cancelled."
+msgstr "Завантаження скасовано."
+
+#: visionMate/dialogs.py:320 visionMate/dialogs.py:408
+msgid "VisionMate description"
+msgstr "VisionMate: опис"
+
+#: visionMate/dialogs.py:331
+msgid "&Question about this image:"
+msgstr "Запита&ння щодо цього зображення:"
+
+#: visionMate/dialogs.py:335
+msgid "As&k"
+msgstr "З&апитати"
+
+#: visionMate/dialogs.py:344
+msgid "Describe &people"
+msgstr "Описати &людей"
+
+#: visionMate/dialogs.py:345
+msgid "Describe the people in this image: how many, what they look like, what they wear and do."
+msgstr "Опиши людей на цьому зображенні: скільки їх, який вони мають вигляд, у що вдягнені та що роблять."
+
+#: visionMate/dialogs.py:347
+msgid "Describe c&olours"
+msgstr "Описати к&ольори"
+
+#: visionMate/dialogs.py:347
+msgid "What are the main colours in this image, and where are they?"
+msgstr "Які основні кольори на цьому зображенні й де вони розташовані?"
+
+#: visionMate/dialogs.py:349
+msgid "&Where is..."
+msgstr "&Де розташовано..."
+
+#: visionMate/dialogs.py:349
+msgid "Where is the "
+msgstr "Де розташовано "
+
+#: visionMate/dialogs.py:360
+msgid "&Copy"
+msgstr "&Копіювати"
+
+#: visionMate/dialogs.py:362
+msgid "C&lose"
+msgstr "Зак&рити"
+
+#: visionMate/dialogs.py:364
+msgid "&Save..."
+msgstr "&Зберегти..."
+
+#: visionMate/dialogs.py:414
+msgid "Save description"
+msgstr "Зберегти опис"
+
+#: visionMate/dialogs.py:415
+msgid "Text files (*.txt)|*.txt"
+msgstr "Текстові файли (*.txt)|*.txt"
+
+#: visionMate/dialogs.py:426
+#, python-brace-format
+msgid "Could not save: {error}"
+msgstr "Не вдалося зберегти: {error}"
+
+#: visionMate/dialogs.py:429
+#, python-brace-format
+msgid "Saved {name}"
+msgstr "Збережено {name}"
+
+#: visionMate/dialogs.py:437
+#, python-brace-format
+msgid ""
+"\n"
+"\n"
+"Question: {question}\n"
+"Answer: {answer}"
+msgstr ""
+"\n"
+"\n"
+"Запитання: {question}\n"
+"Відповідь: {answer}"
+
+#: visionMate/findonscreen.py:110
+msgid "at the top left"
+msgstr "у верхньому лівому куті"
+
+#: visionMate/findonscreen.py:110
+msgid "at the top"
+msgstr "у верхній частині"
+
+#: visionMate/findonscreen.py:110
+msgid "at the top right"
+msgstr "у верхньому правому куті"
+
+#: visionMate/findonscreen.py:112
+msgid "on the left"
+msgstr "ліворуч"
+
+#: visionMate/findonscreen.py:112
+msgid "in the middle"
+msgstr "посередині"
+
+#: visionMate/findonscreen.py:112
+msgid "on the right"
+msgstr "праворуч"
+
+#: visionMate/findonscreen.py:114
+msgid "at the bottom left"
+msgstr "у нижньому лівому куті"
+
+#: visionMate/findonscreen.py:114
+msgid "at the bottom"
+msgstr "внизу"
+
+#: visionMate/findonscreen.py:114
+msgid "at the bottom right"
+msgstr "у правому нижньому куті"
+
+#: visionMate/hardware.py:85
+#, python-brace-format
+msgid "This computer has {gb} GB of memory. VisionMate uses about 3 GB while it is ready, so it may be slow, and other programs may slow down. You can turn off \"Get ready when NVDA starts\" in VisionMate settings to save memory."
+msgstr "На цьому комп’ютері {gb} ГБ оперативної пам’яті. VisionMate використовує приблизно 3 ГБ, коли готовий до роботи, тому його робота та робота інших програм може сповільнитися. Щоб заощадити пам’ять, у налаштуваннях VisionMate можна вимкнути параметр «Готуватися до роботи під час запуску NVDA»."
+
+#: visionMate/hardware.py:92
+msgid "No graphics chip was found that VisionMate can use, so descriptions will run on the processor and may take 5 to 15 seconds."
+msgstr "Не знайдено сумісного графічного процесора. Описи створюватимуться за допомогою центрального процесора, що може тривати від 5 до 15 секунд."
+
+#: visionMate/humancheck.py:42
+msgid "Human check: a box to tick. Use Click on the box; often that is all it asks."
+msgstr "Перевірка «Я не робот»: прапорець, який потрібно позначити. Клацніть прапорець; часто цього достатньо."
+
+#: visionMate/humancheck.py:43
+msgid "Human check: a picture puzzle. Each square is numbered and described; press Space on the squares that match, then the Verify button."
+msgstr "Перевірка «Я не робот»: головоломка із зображеннями. Кожен квадрат пронумеровано й описано. Натисніть пробіл на відповідних квадратах, потім кнопку «Перевірити»."
+
+#: visionMate/humancheck.py:45
+msgid "Human check: press and hold. Use the overlay's actions, Hold the button, on it."
+msgstr "Перевірка «Я не робот»: натискання з утриманням. Скористайтеся дією натискання з утриманням у накладному вікні."
+
+#: visionMate/humancheck.py:46
+msgid "Human check: a slider to drag. Use the overlay's actions, Drag, on the slider."
+msgstr "Перевірка «Я не робот»: повзунок для перетягування. Скористайтеся дією перетягування в накладному вікні."
+
+#: visionMate/humancheck.py:47
+msgid "Human check: characters to type from a picture. The characters are read by OCR and may be wrong."
+msgstr "Перевірка «Я не робот»: потрібно ввести символи із зображення. Символи розпізнаються за допомогою OCR, тому можливі помилки."
+
+#: visionMate/humancheck.py:48
+msgid "Human check: an audio challenge. Play it and type what you hear."
+msgstr "Перевірка «Я не робот»: аудіозавдання. Відтворіть його та введіть почуте."
+
+#: visionMate/humancheck.py:53
+msgid "It also has an audio way, which needs no sight: look for the audio or headphones button."
+msgstr "Також передбачений аудіорежим, для якого не потрібно дивитися на екран: знайдіть кнопку «Аудіо» або «Навушники»."
+
+#: visionMate/moredialogs.py:36 visionMate/moredialogs.py:88
+msgid "What VisionMate remembers"
+msgstr "Що пам’ятає VisionMate"
+
+#: visionMate/moredialogs.py:40
+msgid "VisionMate gives these to the vision data with every description and answer you ask for. They stay on this computer. In a description window you can also type \"remember that ...\", \"forget ...\" or \"what do you remember\"."
+msgstr "VisionMate передає ці відомості моделі розпізнавання зображень під час створення кожного опису чи відповіді. Вони зберігаються на цьому комп’ютері. У вікні опису також можна ввести команди «remember that ...» (запам’ятай, що...), «forget ...» (забудь...) або «what do you remember» (що ти пам’ятаєш)."
+
+#: visionMate/moredialogs.py:47
+msgid "&Add..."
+msgstr "&Додати..."
+
+#: visionMate/moredialogs.py:48
+msgid "&Remove"
+msgstr "&Видалити"
+
+#: visionMate/moredialogs.py:49
+msgid "Remove a&ll"
+msgstr "Видалити &все"
+
+#: visionMate/moredialogs.py:67
+msgid "Nothing yet"
+msgstr "Поки що нічого"
+
+#: visionMate/moredialogs.py:72
+msgid "What should VisionMate remember? For example: I am colour blind, always name colours."
+msgstr "Що має пам’ятати VisionMate? Наприклад: я дальтонік, завжди називайте кольори."
+
+#: visionMate/moredialogs.py:73
+msgid "Add a memory"
+msgstr "Додати відомості для запам’ятовування"
+
+#: visionMate/moredialogs.py:88
+msgid "Remove everything VisionMate remembers?"
+msgstr "Видалити все, що пам’ятає VisionMate?"
+
+#: visionMate/moredialogs.py:104
+msgid "How VisionMate answers"
+msgstr "Як відповідає VisionMate"
+
+#: visionMate/moredialogs.py:110
+msgid "&Instruction:"
+msgstr "&Інструкція:"
+
+#: visionMate/moredialogs.py:114
+msgid "&Text:"
+msgstr "&Текст:"
+
+#: visionMate/moredialogs.py:119
+msgid "&Restore this one"
+msgstr "&Відновити цю інструкцію"
+
+#: visionMate/moredialogs.py:120
+msgid "Restore &all"
+msgstr "Відновити &все"
+
+#: visionMate/moredialogs.py:121
+msgid "OK"
+msgstr "Гаразд"
+
+#: visionMate/moredialogs.py:122 visionMate/overlayglue.py:292
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: visionMate/moredialogs.py:153
+msgid "Restored"
+msgstr "Відновлено"
+
+#: visionMate/moredialogs.py:159
+msgid "All restored"
+msgstr "Відновлено все"
+
+#: visionMate/moredialogs.py:175
+msgid ""
+"VisionMate portable copy\r\n"
+"\r\n"
+"This folder holds the VisionMate add-on and its vision data, so another computer needs no download.\r\n"
+"\r\n"
+"1. On the other computer, open VisionMate.nvda-addon and install it in NVDA, then restart NVDA.\r\n"
+"2. When VisionMate's welcome window opens, choose \"From a portable copy\", and choose this folder. If this folder is on a flash drive, VisionMate finds it by itself.\r\n"
+"\r\n"
+"The vision data is licensed under the Apache License 2.0; its notice is in the vision data folder.\r\n"
+msgstr ""
+"Переносна копія VisionMate\r\n"
+"\r\n"
+"У цій папці міститься додаток VisionMate та дані для розпізнавання зображень, тому на іншому комп’ютері не потрібно нічого завантажувати.\r\n"
+"\r\n"
+"1. На іншому комп’ютері відкрийте VisionMate.nvda-addon, встановіть додаток у NVDA та перезапустіть NVDA.\r\n"
+"2. Коли відкриється вікно привітання VisionMate, виберіть «З переносної копії» та вкажіть цю папку. Якщо вона міститься на флешнакопичувачі, VisionMate знайде її автоматично.\r\n"
+"\r\n"
+"Дані для розпізнавання зображень поширюються за ліцензією Apache License 2.0; відповідне повідомлення міститься в папці з цими даними.\r\n"
+
+#: visionMate/moredialogs.py:190
+msgid "Where should the portable copy go? For example a flash drive"
+msgstr "Де зберегти переносну копію? Наприклад, на флешнакопичувачі"
+
+#: visionMate/moredialogs.py:206
+#, python-brace-format
+msgid "Not enough space there: the copy needs {needed} MB and {free} MB is free."
+msgstr "Недостатньо місця: для копії потрібно {needed} МБ, вільно {free} МБ."
+
+#: visionMate/moredialogs.py:210
+msgid "VisionMate portable copy"
+msgstr "Переносна копія VisionMate"
+
+#: visionMate/moredialogs.py:210
+msgid "Copying..."
+msgstr "Копіювання..."
+
+#: visionMate/moredialogs.py:236
+msgid "Portable copy cancelled."
+msgstr "Створення переносної копії скасовано."
+
+#: visionMate/moredialogs.py:242
+#, python-brace-format
+msgid "The portable copy failed: {error}"
+msgstr "Не вдалося створити переносну копію: {error}"
+
+#: visionMate/moredialogs.py:246
+#, python-brace-format
+msgid "The portable copy is ready in {folder}."
+msgstr "Переносна копія готова в папці {folder}."
+
+#: visionMate/overlay.py:315 visionMate/overlay.py:799
+msgid "Nothing found in this window."
+msgstr "У цьому вікні нічого не знайдено."
+
+#: visionMate/overlay.py:376
+#, python-brace-format
+msgid "{name} icon"
+msgstr "піктограма {name}"
+
+#: visionMate/overlay.py:384
+#, python-brace-format
+msgid "{item}, marked in red"
+msgstr "{item}, позначено червоним"
+
+#: visionMate/overlay.py:392
+#, python-brace-format
+msgid "Square {number}: {name}"
+msgstr "Квадрат {number}: {name}"
+
+#: visionMate/overlay.py:394
+#, python-brace-format
+msgid "Square {number}, describing"
+msgstr "Квадрат {number}: створення опису"
+
+#: visionMate/overlay.py:400
+#, python-brace-format
+msgid "{name} button"
+msgstr "кнопка {name}"
+
+#: visionMate/overlay.py:400
+msgid "button, naming"
+msgstr "кнопка, визначення назви"
+
+#: visionMate/overlay.py:402
+msgid "icon, naming"
+msgstr "піктограма, визначення назви"
+
+#: visionMate/overlay.py:406
+#, python-brace-format
+msgid "{text} button"
+msgstr "кнопка {text}"
+
+#: visionMate/overlay.py:409
+#, python-brace-format
+msgid "{text} edit field"
+msgstr "поле редагування {text}"
+
+#: visionMate/overlay.py:409
+msgid "edit field"
+msgstr "поле редагування"
+
+#: visionMate/overlay.py:412
+#, python-brace-format
+msgid "{text} heading"
+msgstr "заголовок {text}"
+
+#: visionMate/overlay.py:415
+#, python-brace-format
+msgid "{text} link"
+msgstr "посилання {text}"
+
+#: visionMate/overlay.py:418
+msgid "checked"
+msgstr "позначено"
+
+#: visionMate/overlay.py:418
+msgid "not checked"
+msgstr "не позначено"
+
+#: visionMate/overlay.py:421
+#, python-brace-format
+msgid "{text} checkbox, {state}"
+msgstr "прапорець {text}, {state}"
+
+#: visionMate/overlay.py:423
+#, python-brace-format
+msgid "{text} radio button, {state}"
+msgstr "радіокнопка {text}, {state}"
+
+#: visionMate/overlay.py:431
+msgid "Dialog"
+msgstr "Діалог"
+
+#: visionMate/overlay.py:431
+msgid "Panel"
+msgstr "Панель"
+
+#: visionMate/overlay.py:431
+msgid "Top bar"
+msgstr "Верхня панель"
+
+#: visionMate/overlay.py:431
+msgid "Bottom bar"
+msgstr "Нижня панель"
+
+#: visionMate/overlay.py:432
+msgid "Left panel"
+msgstr "Ліва панель"
+
+#: visionMate/overlay.py:432
+msgid "Right panel"
+msgstr "Права панель"
+
+#: visionMate/overlay.py:432
+msgid "Main area"
+msgstr "Основна область"
+
+#: visionMate/overlay.py:437
+#, python-brace-format
+msgid "{area}: {title}"
+msgstr "{area}: {title}"
+
+#: visionMate/overlay.py:439
+#, python-brace-format
+msgid "{area}, {count} items"
+msgstr "{area}, кількість елементів: {count}"
+
+#: visionMate/overlay.py:573
+#, python-brace-format
+msgid "{colour} colour"
+msgstr "{colour} колір"
+
+#: visionMate/overlay.py:613
+#, python-brace-format
+msgid "{title}, {count} items"
+msgstr "{title}, кількість елементів: {count}"
+
+#: visionMate/overlay.py:618
+#, python-brace-format
+msgid "{count} marked in red. R moves to them."
+msgstr "Позначено червоним: {count}. R — перехід до них."
+
+#: visionMate/overlay.py:622
+#, python-brace-format
+msgid "Selected: {item}"
+msgstr "Вибрано: {item}"
+
+#: visionMate/overlay.py:668
+#, python-brace-format
+msgid "Table, {rows} rows, {columns} columns"
+msgstr "Таблиця, рядків: {rows}, стовпців: {columns}"
+
+#: visionMate/overlay.py:681
+msgid "more above and below"
+msgstr "вище й нижче є ще вміст"
+
+#: visionMate/overlay.py:684
+msgid "more below"
+msgstr "нижче є ще вміст"
+
+#: visionMate/overlay.py:687
+msgid "more above"
+msgstr "вище є ще вміст"
+
+#: visionMate/overlay.py:720
+msgid "VisionMate overlay"
+msgstr "Накладне вікно VisionMate"
+
+#: visionMate/overlay.py:807
+msgid "it looks selected"
+msgstr "схоже, що його вибрано"
+
+#: visionMate/overlay.py:807
+msgid "it is the usual next step"
+msgstr "це звичайний наступний крок"
+
+#: visionMate/overlay.py:808
+msgid "it is an empty field to type in"
+msgstr "це порожнє поле для введення"
+
+#: visionMate/overlay.py:808
+msgid "it is the biggest button"
+msgstr "це найбільша кнопка"
+
+#: visionMate/overlay.py:809
+msgid "it is the first item"
+msgstr "це перший елемент"
+
+#: visionMate/overlay.py:812
+#, python-brace-format
+msgid "Most useful here, because {why}. A for actions."
+msgstr "Найкорисніший елемент, оскільки {why}. A — додаткові дії."
+
+#: visionMate/overlay.py:824
+msgid "No item here."
+msgstr "Тут немає жодного елемента."
+
+#: visionMate/overlay.py:837
+msgid "No next item marked in red"
+msgstr "Немає наступного елемента, позначеного червоним"
+
+#: visionMate/overlay.py:841
+msgid "No previous item marked in red"
+msgstr "Немає попереднього елемента, позначеного червоним"
+
+#: visionMate/overlay.py:936
+msgid "No next heading"
+msgstr "Немає наступного заголовка"
+
+#: visionMate/overlay.py:940
+msgid "No previous heading"
+msgstr "Немає попереднього заголовка"
+
+#: visionMate/overlay.py:944
+msgid "No next button"
+msgstr "Немає наступної кнопки"
+
+#: visionMate/overlay.py:948
+msgid "No previous button"
+msgstr "Немає попередньої кнопки"
+
+#: visionMate/overlay.py:952
+msgid "No next edit field"
+msgstr "Немає наступного поля редагування"
+
+#: visionMate/overlay.py:956
+msgid "No previous edit field"
+msgstr "Немає попереднього поля редагування"
+
+#: visionMate/overlay.py:960
+msgid "No next checkbox"
+msgstr "Немає наступного прапорця"
+
+#: visionMate/overlay.py:964
+msgid "No previous checkbox"
+msgstr "Немає попереднього прапорця"
+
+#: visionMate/overlay.py:968
+msgid "No next link"
+msgstr "Немає наступного посилання"
+
+#: visionMate/overlay.py:972
+msgid "No previous link"
+msgstr "Немає попереднього посилання"
+
+#: visionMate/overlay.py:976
+msgid "No next area"
+msgstr "Немає наступної області"
+
+#: visionMate/overlay.py:980
+msgid "No previous area"
+msgstr "Немає попередньої області"
+
+#: visionMate/overlay.py:984
+msgid "No next table"
+msgstr "Немає наступної таблиці"
+
+#: visionMate/overlay.py:988
+msgid "No previous table"
+msgstr "Немає попередньої таблиці"
+
+#: visionMate/overlay.py:996
+msgid "Not in a table"
+msgstr "Не в таблиці"
+
+#: visionMate/overlay.py:1001
+msgid "Edge of table"
+msgstr "Межа таблиці"
+
+#: visionMate/overlay.py:1006
+#, python-brace-format
+msgid "Row {row}, column {column}"
+msgstr "Рядок {row}, стовпець {column}"
+
+#: visionMate/overlayglue.py:42
+msgid "This window has no location on screen."
+msgstr "Це вікно не має розташування на екрані."
+
+#: visionMate/overlayglue.py:51 visionMate/settings.py:110
+msgid "Overlay"
+msgstr "Накладне вікно"
+
+#: visionMate/overlayglue.py:64
+msgid "Could not open the overlay."
+msgstr "Не вдалося відкрити накладне вікно."
+
+#: visionMate/overlayglue.py:190
+msgid "What are you looking for? For example: Save button"
+msgstr "Що ви шукаєте? Наприклад: кнопка «Зберегти»"
+
+#: visionMate/overlayglue.py:191 visionMate/overlayglue.py:228
+msgid "VisionMate find on screen"
+msgstr "VisionMate: пошук на екрані"
+
+#: visionMate/overlayglue.py:217
+#, python-brace-format
+msgid "Not found: {query}. This window has {count} items; NVDA+Alt+O lists them."
+msgstr "Не знайдено: {query}. Кількість елементів у вікні: {count}. NVDA+Alt+O відкриває їхній список."
+
+#: visionMate/overlayglue.py:220
+#, python-brace-format
+msgid "{item}, {place}"
+msgstr "{item}, {place}"
+
+#: visionMate/overlayglue.py:227
+#, python-brace-format
+msgid "{count} matches. Choose one:"
+msgstr "Збігів: {count}. Виберіть один:"
+
+#: visionMate/overlayglue.py:281
+msgid "VisionMate found"
+msgstr "VisionMate: результати пошуку"
+
+#: visionMate/overlayglue.py:287
+msgid "&Click"
+msgstr "&Клацнути"
+
+#: visionMate/overlayglue.py:289
+msgid "&Move the mouse there"
+msgstr "&Перемістити туди вказівник миші"
+
+#: visionMate/overlayglue.py:291
+msgid "M&ore..."
+msgstr "&Додаткові дії..."
+
+#: visionMate/photos.py:140
+msgid "Getting the photo"
+msgstr "Отримання зображення"
+
+#: visionMate/photos.py:153
+msgid "Could not get the photo from WinZapp."
+msgstr "Не вдалося отримати зображення з WinZapp."
+
+#: visionMate/photos.py:368 visionMate/photos.py:376
+#, python-brace-format
+msgid "Probably {name}"
+msgstr "Ймовірно, {name}"
+
+#: visionMate/photos.py:383
+msgid "Name (leave empty to remove your name):"
+msgstr "Назва (залиште поле порожнім, щоб видалити власну назву):"
+
+#: visionMate/photos.py:383
+msgid "VisionMate name"
+msgstr "VisionMate: назва елемента"
+
+#: visionMate/photos.py:395
+msgid "Name saved"
+msgstr "Назву збережено"
+
+#: visionMate/photos.py:395
+msgid "Name removed"
+msgstr "Назву видалено"
+
+#: visionMate/pointermode.py:35
+msgid "mouse wheel"
+msgstr "коліщатко миші"
+
+#: visionMate/pointermode.py:35
+msgid "dragging up and down"
+msgstr "перетягування вгору та вниз"
+
+#: visionMate/pointermode.py:35
+msgid "dragging sideways"
+msgstr "перетягування вбік"
+
+#: visionMate/pointermode.py:36
+msgid "turning in a circle"
+msgstr "рух по колу"
+
+#: visionMate/pointermode.py:126
+msgid "Pointer mode. Arrows move the mouse, Enter clicks, A for more, Escape to leave."
+msgstr "Режим вказівника. Стрілки переміщують вказівник миші, Enter — клацання, A — додаткові дії, Escape — вихід."
+
+#: visionMate/pointermode.py:131
+msgid "Pointer mode off"
+msgstr "Режим вказівника вимкнено"
+
+#: visionMate/pointermode.py:163
+msgid "Holding. Move with the arrows, Space lets go."
+msgstr "Кнопка утримується. Переміщуйте вказівник стрілками. Пробіл відпускає кнопку."
+
+#: visionMate/pointermode.py:174
+msgid "Middle of the window"
+msgstr "Посередині вікна"
+
+#: visionMate/pointermode.py:181
+msgid "Game mouse on: the arrows move the mouse the way a game reads it."
+msgstr "Режим ігрової миші увімкнено: стрілки імітують рухи миші так, як їх сприймає гра."
+
+#: visionMate/pointermode.py:183
+msgid "Game mouse off"
+msgstr "Режим ігрової миші вимкнено"
+
+#: visionMate/pointermode.py:217
+msgid "Nothing"
+msgstr "Нічого"
+
+#: visionMate/pointermode.py:246
+msgid "Blank"
+msgstr "Порожньо"
+
+#: visionMate/pointermode.py:264
+#, python-brace-format
+msgid "Dial mode for {name}. Up and down arrows change it, by {method}. M for another way, Escape to leave."
+msgstr "Режим регулювання для {name}. Стрілки вгору й вниз змінюють значення, спосіб: {method}. M — інший спосіб, Escape — вихід."
+
+#: visionMate/pointermode.py:279
+#, python-brace-format
+msgid "By {method}"
+msgstr "Спосіб: {method}"
+
+#: visionMate/pointermode.py:286
+msgid "Dial mode off"
+msgstr "Режим регулювання вимкнено"
+
+#: visionMate/pointermode.py:298
+msgid "No number shows"
+msgstr "Числове значення не показано"
+
+#: visionMate/pointermode.py:372
+#, python-brace-format
+msgid "{number} percent"
+msgstr "{number}%"
+
+#: visionMate/settings.py:87
+msgid "Descriptions"
+msgstr "Описи"
+
+#: visionMate/settings.py:90
+msgid "&Automatically describe images without a label, photos in chats and photos in image viewers (NVDA+Alt+G)"
+msgstr "&Автоматично описувати зображення без підписів, фотографії в чатах і програмах для перегляду зображень (NVDA+Alt+G)"
+
+#: visionMate/settings.py:93
+msgid "Describe images further down the page in the bac&kground, so they are ready sooner"
+msgstr "Описувати зображення далі на сторінці у &фоновому режимі, щоб описи були готові раніше"
+
+#: visionMate/settings.py:96
+msgid "Name buttons that have no &name, from their icon (NVDA+Alt+B)"
+msgstr "Визначати &назви кнопок без назви за їхніми піктограмами (NVDA+Alt+B)"
+
+#: visionMate/settings.py:99
+msgid "Use Windows &OCR to read screen text exactly"
+msgstr "Використовувати Windows &OCR для точного читання тексту на екрані"
+
+#: visionMate/settings.py:101
+msgid "Answer in NVDA's &language"
+msgstr "Відповідати мовою &NVDA"
+
+#: visionMate/settings.py:103
+msgid "Play a soft &tick while waiting for a description"
+msgstr "Відтворювати тихий &звуковий сигнал під час очікування опису"
+
+#: visionMate/settings.py:105
+msgid "What VisionMate &remembers about you..."
+msgstr "Що VisionMate &пам’ятає про вас..."
+
+#: visionMate/settings.py:107
+msgid "How VisionMate answers, and your own &instructions..."
+msgstr "Як відповідає VisionMate, та ваші власні &інструкції..."
+
+#: visionMate/settings.py:113
+msgid "Keep the o&verlay up to date as the window changes"
+msgstr "Оновлювати &накладне вікно, коли змінюється вікно програми"
+
+#: visionMate/settings.py:116
+msgid "Status and help"
+msgstr "Стан і допомога"
+
+#: visionMate/settings.py:119
+msgid "Say \"Still working\" after:"
+msgstr "Повідомляти «Ще працюю» через:"
+
+#: visionMate/settings.py:121
+msgid "5 seconds"
+msgstr "5 секунд"
+
+#: visionMate/settings.py:121
+msgid "10 seconds"
+msgstr "10 секунд"
+
+#: visionMate/settings.py:121
+msgid "15 seconds"
+msgstr "15 секунд"
+
+#: visionMate/settings.py:121
+msgid "30 seconds"
+msgstr "30 секунд"
+
+#: visionMate/settings.py:121
+msgid "Never (NVDA+Alt+P asks)"
+msgstr "Ніколи (NVDA+Alt+P повідомляє стан за запитом)"
+
+#: visionMate/settings.py:124
+msgid "Offer &help when a window, dialog or control tells NVDA little (NVDA+Alt+Y takes it)"
+msgstr "Пропонувати &допомогу, коли вікно, діалог або елемент керування надає NVDA мало інформації (NVDA+Alt+Y — скористатися допомогою)"
+
+#: visionMate/settings.py:127
+msgid "Game &controller:"
+msgstr "Ігровий &контролер:"
+
+#: visionMate/settings.py:129
+msgid "Tell me when one is connected; View and Menu held together for controller mode"
+msgstr "Повідомляти про підключення контролера; одночасне утримання View і Menu вмикає режим контролера"
+
+#: visionMate/settings.py:130
+msgid "Listen for View and Menu, but say nothing when one is connected"
+msgstr "Відстежувати натискання кнопок View і Menu, але не повідомляти про підключення контролера"
+
+#: visionMate/settings.py:131
+msgid "Do not look for a game controller"
+msgstr "Не шукати ігровий контролер"
+
+#: visionMate/settings.py:134
+msgid "VisionMate's voice, for descriptions and answers"
+msgstr "Голос VisionMate для описів та відповідей"
+
+#: visionMate/settings.py:136
+msgid "&Pitch change:"
+msgstr "Зміна &висоти голосу:"
+
+#: visionMate/settings.py:137
+msgid "Ra&te change:"
+msgstr "Зміна &швидкості мовлення:"
+
+#: visionMate/settings.py:138
+msgid "Vol&ume change:"
+msgstr "Зміна &гучності:"
+
+#: visionMate/settings.py:140
+msgid "&Hear VisionMate's voice"
+msgstr "&Прослухати голос VisionMate"
+
+#: visionMate/settings.py:143
+msgid "Speed and memory"
+msgstr "Швидкість та пам’ять"
+
+#: visionMate/settings.py:145
+msgid "Use the &graphics card (much faster)"
+msgstr "Використовувати &відеокарту (набагато швидше)"
+
+#: visionMate/settings.py:148
+msgid "Get &ready when NVDA starts (fastest first description, uses memory)"
+msgstr "&Готуватися до роботи під час запуску NVDA (перший опис швидше, але використовується пам’ять)"
+
+#: visionMate/settings.py:150
+msgid "Make a portable &copy, for a flash drive or another computer..."
+msgstr "Створити переносну &копію для флешнакопичувача або іншого комп’ютера..."
+
+#: visionMate/settings.py:153
+msgid "Reset to &defaults"
+msgstr "Скинути до &початкових налаштувань"
+
+#: visionMate/settings.py:168
+msgid "Your own instruction, added to every description and answer you ask for"
+msgstr "Ваша власна інструкція, яка додається до кожного запитаного опису чи відповіді"
+
+#: visionMate/settings.py:169
+msgid "Quick description (press once)"
+msgstr "Короткий опис (натисніть один раз)"
+
+#: visionMate/settings.py:170
+msgid "Detailed description (press twice)"
+msgstr "Детальний опис (натисніть двічі)"
+
+#: visionMate/settings.py:171
+msgid "Automatic descriptions of images"
+msgstr "Автоматичні описи зображень"
+
+#: visionMate/settings.py:172
+msgid "Names for buttons from their icon"
+msgstr "Визначення назв кнопок за піктограмами"
+
+#: visionMate/settings.py:173
+msgid "Honesty, added to every description"
+msgstr "Вимога достовірності для кожного опису"
+
+#: visionMate/settings.py:188
+msgid "This is how VisionMate describes pictures."
+msgstr "Ось як VisionMate описує зображення."
+
+#: visionMate/settings.py:203
+msgid "Settings reset to defaults. Press OK to keep them."
+msgstr "Початкові налаштування відновлено. Натисніть «Гаразд», щоб зберегти їх."
+
+#, python-brace-format
+#~ msgid "What's new in VisionMate {version}"
+#~ msgstr "Що нового у VisionMate {version}"
